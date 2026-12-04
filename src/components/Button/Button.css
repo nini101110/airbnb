@@ -1,0 +1,126 @@
+/* Button — Airbnb UI Kit. Semantic/layout tokens only. */
+.ds-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: calc(var(--spacing) * 2);
+  padding: calc(var(--spacing) * 3) calc(var(--spacing) * 6);
+  border: var(--border-width-thin) solid transparent;
+  border-radius: var(--radius-md);
+  font-family: var(--font-sans);
+  font-size: var(--text-body-1);
+  font-weight: var(--font-weight-medium);
+  line-height: var(--leading-normal);
+  cursor: pointer;
+  transition: background var(--duration-fast) var(--ease-standard),
+              border-color var(--duration-fast) var(--ease-standard);
+  text-decoration: none;
+}
+
+/* ── Primary ── */
+.ds-button--primary {
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  border-color: transparent;
+}
+.ds-button--primary:hover:not(:disabled):not(.ds-button--loading) {
+  background: var(--color-primary-hover);
+}
+.ds-button--primary:active:not(:disabled):not(.ds-button--loading) {
+  background: var(--color-primary);
+}
+
+/* ── Secondary ── */
+.ds-button--secondary {
+  background: var(--color-text);
+  color: var(--color-on-primary);
+  border-color: transparent;
+}
+.ds-button--secondary:hover:not(:disabled):not(.ds-button--loading) {
+  background: var(--color-neutral-08);
+}
+.ds-button--secondary:active:not(:disabled):not(.ds-button--loading) {
+  background: var(--color-text);
+}
+
+/* ── Tertiary ── */
+.ds-button--tertiary {
+  background: transparent;
+  color: var(--color-text);
+  border-color: var(--color-border);
+}
+.ds-button--tertiary:hover:not(:disabled):not(.ds-button--loading) {
+  background: var(--color-surface);
+}
+.ds-button--tertiary:active:not(:disabled):not(.ds-button--loading) {
+  background: var(--color-neutral-02);
+}
+
+/* ── Sizes ── */
+.ds-button--l {
+  width: 100%;
+  min-height: calc(var(--spacing) * 12);
+}
+.ds-button--m {
+  min-height: calc(var(--spacing) * 12);
+}
+.ds-button--s {
+  min-height: calc(var(--spacing) * 12);
+  padding: calc(var(--spacing) * 2) calc(var(--spacing) * 4);
+  font-size: var(--text-body-2);
+}
+
+/* ── Focus ring — keyboard only ── */
+.ds-button:focus-visible,
+.ds-button:focus {
+  outline: 2px solid var(--color-text);
+  outline-offset: 2px;
+}
+.ds-button:focus:not(:focus-visible) {
+  outline: none;
+}
+
+/* ── Disabled ── */
+.ds-button:disabled,
+.ds-button[aria-disabled="true"] {
+  background: var(--color-surface-raised);
+  color: var(--color-on-primary);
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+.ds-button--tertiary:disabled,
+.ds-button--tertiary[aria-disabled="true"] {
+  background: transparent;
+  color: var(--color-text-disabled);
+  opacity: 1;
+}
+
+/* ── Loading ── */
+.ds-button--loading {
+  position: relative;
+  color: transparent !important;
+  pointer-events: none;
+}
+.ds-button__loading-dots {
+  position: absolute;
+  display: flex;
+  gap: calc(var(--spacing) * 1.5);
+  align-items: center;
+  justify-content: center;
+  inset: 0;
+}
+.ds-button__loading-dots span {
+  display: block;
+  width: calc(var(--spacing) * 2);
+  height: calc(var(--spacing) * 2);
+  border-radius: 50%;
+  background: var(--color-on-primary);
+  animation: ds-button-dot 1.2s ease-in-out infinite;
+}
+.ds-button__loading-dots span:nth-child(2) { animation-delay: 0.15s; }
+.ds-button__loading-dots span:nth-child(3) { animation-delay: 0.3s; }
+
+@keyframes ds-button-dot {
+  0%, 80%, 100% { opacity: 0.3; transform: scale(0.8); }
+  40% { opacity: 1; transform: scale(1); }
+}

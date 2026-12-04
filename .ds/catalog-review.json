@@ -1,0 +1,900 @@
+{
+  "schemaVersion": 1,
+  "components": {
+    "Button": {
+      "reviewVersion": 2,
+      "reviewer": "Hassan",
+      "source": {
+        "kind": "figma",
+        "ref": "https://www.figma.com/design/Gk7qj7N2Z6udi4cayuraA0/Hassan-Yin-Mei_Assignent2_Airbnb-UI-Kit?node-id=232-1522&m=dev"
+      },
+      "scope": [
+        {
+          "props": {
+            "variant": "primary",
+            "size": "m",
+            "loading": false,
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "hover",
+            "active",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "variant": "secondary",
+            "size": "m",
+            "loading": false,
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "hover",
+            "active",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "variant": "tertiary",
+            "size": "m",
+            "loading": false,
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "hover",
+            "active",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "variant": "primary",
+            "size": "m",
+            "loading": true,
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "hover",
+            "active",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "variant": "primary",
+            "size": "m",
+            "loading": false,
+            "disabled": true,
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "disabled"
+          ]
+        },
+        {
+          "props": {
+            "variant": "primary",
+            "size": "l",
+            "loading": false,
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "hover",
+            "active",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "variant": "primary",
+            "size": "s",
+            "loading": false,
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "hover",
+            "active",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "variant": "secondary",
+            "size": "l",
+            "loading": false,
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "hover",
+            "active",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "variant": "secondary",
+            "size": "s",
+            "loading": false,
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "hover",
+            "active",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "variant": "tertiary",
+            "size": "l",
+            "loading": false,
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "hover",
+            "active",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "variant": "tertiary",
+            "size": "s",
+            "loading": false,
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "hover",
+            "active",
+            "focus"
+          ]
+        }
+      ],
+      "evidenceId": "Storybook: Primary, Secondary, Tertiary, Loading, Disabled, Focus, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix; appearance:true, pointer:true, keyboard:true, disabled:true; ",
+      "reviewedAt": "2026-12-04T09:29:21.129Z",
+      "note": "",
+      "checklist": [
+        {
+          "id": "appearance",
+          "passed": true
+        },
+        {
+          "id": "pointer",
+          "passed": true
+        },
+        {
+          "id": "keyboard",
+          "passed": true
+        },
+        {
+          "id": "disabled",
+          "passed": true
+        }
+      ],
+      "examples": [
+        {
+          "story": "Primary",
+          "file": "src\\components\\Button\\Button.stories.tsx",
+          "props": {
+            "variant": "primary",
+            "size": "m",
+            "loading": false,
+            "type": "button"
+          }
+        },
+        {
+          "story": "Secondary",
+          "file": "src\\components\\Button\\Button.stories.tsx",
+          "props": {
+            "variant": "secondary",
+            "size": "m",
+            "loading": false,
+            "type": "button"
+          }
+        },
+        {
+          "story": "Tertiary",
+          "file": "src\\components\\Button\\Button.stories.tsx",
+          "props": {
+            "variant": "tertiary",
+            "size": "m",
+            "loading": false,
+            "type": "button"
+          }
+        },
+        {
+          "story": "Loading",
+          "file": "src\\components\\Button\\Button.stories.tsx",
+          "props": {
+            "variant": "primary",
+            "size": "m",
+            "loading": true,
+            "type": "button"
+          }
+        },
+        {
+          "story": "Disabled",
+          "file": "src\\components\\Button\\Button.stories.tsx",
+          "props": {
+            "variant": "primary",
+            "size": "m",
+            "loading": false,
+            "disabled": true,
+            "type": "button"
+          }
+        },
+        {
+          "story": "Focus",
+          "file": "src\\components\\Button\\Button.stories.tsx",
+          "props": {
+            "variant": "primary",
+            "size": "m",
+            "loading": false,
+            "type": "button"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src\\components\\Button\\Button.stories.tsx",
+          "props": {
+            "variant": "primary",
+            "size": "l",
+            "loading": false,
+            "type": "button"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src\\components\\Button\\Button.stories.tsx",
+          "props": {
+            "variant": "primary",
+            "size": "m",
+            "loading": false,
+            "type": "button"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src\\components\\Button\\Button.stories.tsx",
+          "props": {
+            "variant": "primary",
+            "size": "s",
+            "loading": false,
+            "type": "button"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src\\components\\Button\\Button.stories.tsx",
+          "props": {
+            "variant": "secondary",
+            "size": "l",
+            "loading": false,
+            "type": "button"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src\\components\\Button\\Button.stories.tsx",
+          "props": {
+            "variant": "secondary",
+            "size": "m",
+            "loading": false,
+            "type": "button"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src\\components\\Button\\Button.stories.tsx",
+          "props": {
+            "variant": "secondary",
+            "size": "s",
+            "loading": false,
+            "type": "button"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src\\components\\Button\\Button.stories.tsx",
+          "props": {
+            "variant": "tertiary",
+            "size": "l",
+            "loading": false,
+            "type": "button"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src\\components\\Button\\Button.stories.tsx",
+          "props": {
+            "variant": "tertiary",
+            "size": "m",
+            "loading": false,
+            "type": "button"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src\\components\\Button\\Button.stories.tsx",
+          "props": {
+            "variant": "tertiary",
+            "size": "s",
+            "loading": false,
+            "type": "button"
+          }
+        }
+      ],
+      "behavior": {
+        "decision": "approved",
+        "codeHash": "61d3e06aac6d62371e682e3356ffc9dac8c4c7dcef93b99d24981482fee11bb6",
+        "cssHash": "ace6379417612182afaba1d95c3113e25e300e105c4db131039ec08759ab9534",
+        "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de"
+      },
+      "visual": {
+        "decision": "approved",
+        "tokensHash": "71e6c1affa77015288e4d66e76cf9bb5535b8255d55132f384cfafc7ef841c6b"
+      }
+    },
+    "Navigation": {
+      "reviewVersion": 2,
+      "reviewer": "Hassan",
+      "source": {
+        "kind": "figma",
+        "ref": "https://www.figma.com/design/Gk7qj7N2Z6udi4cayuraA0/Hassan-Yin-Mei_Assignent2_Airbnb-UI-Kit?node-id=234-2096&m=dev"
+      },
+      "scope": [
+        {
+          "props": {
+            "variant": "full",
+            "hasNotifications": true
+          },
+          "states": [
+            "default",
+            "hover",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "variant": "compact",
+            "hasNotifications": false
+          },
+          "states": [
+            "default",
+            "hover",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "variant": "detailed",
+            "hasNotifications": false
+          },
+          "states": [
+            "default",
+            "hover",
+            "focus"
+          ]
+        }
+      ],
+      "evidenceId": "Storybook: Full, Compact, Detailed; appearance:true, pointer:true, keyboard:true; ",
+      "reviewedAt": "2026-12-04T09:31:15.107Z",
+      "note": "",
+      "checklist": [
+        {
+          "id": "appearance",
+          "passed": true
+        },
+        {
+          "id": "pointer",
+          "passed": true
+        },
+        {
+          "id": "keyboard",
+          "passed": true
+        }
+      ],
+      "examples": [
+        {
+          "story": "Full",
+          "file": "src\\components\\Navigation\\Navigation.stories.tsx",
+          "props": {
+            "variant": "full",
+            "hasNotifications": true
+          }
+        },
+        {
+          "story": "Compact",
+          "file": "src\\components\\Navigation\\Navigation.stories.tsx",
+          "props": {
+            "variant": "compact",
+            "hasNotifications": false
+          }
+        },
+        {
+          "story": "Detailed",
+          "file": "src\\components\\Navigation\\Navigation.stories.tsx",
+          "props": {
+            "variant": "detailed",
+            "hasNotifications": false
+          }
+        }
+      ],
+      "behavior": {
+        "decision": "approved",
+        "codeHash": "95921e6abd1e083bd590ed2e81116d98dd26b18869fb0f75eca0ccc68d0ea34a",
+        "cssHash": "69f7c5a51e22de9b0b44c58d85122820f6f280616035e2d764f9d71fee95d2a9",
+        "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de"
+      },
+      "visual": {
+        "decision": "approved",
+        "tokensHash": "71e6c1affa77015288e4d66e76cf9bb5535b8255d55132f384cfafc7ef841c6b"
+      }
+    },
+    "Card": {
+      "reviewVersion": 2,
+      "reviewer": "Hassan",
+      "source": {
+        "kind": "figma",
+        "ref": "https://www.figma.com/design/Gk7qj7N2Z6udi4cayuraA0/Hassan-Yin-Mei_Assignent2_Airbnb-UI-Kit?node-id=232-1780&m=dev"
+      },
+      "scope": [
+        {
+          "props": {
+            "favorite": true,
+            "variant": "default"
+          },
+          "states": [
+            "default",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "badge": "superhost",
+            "favorite": true,
+            "variant": "default"
+          },
+          "states": [
+            "default",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "badge": "close",
+            "favorite": true,
+            "variant": "default"
+          },
+          "states": [
+            "default",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "favorite": false,
+            "variant": "default"
+          },
+          "states": [
+            "default",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "favorite": false,
+            "variant": "booking"
+          },
+          "states": [
+            "default",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "favorite": false,
+            "variant": "horizontal"
+          },
+          "states": [
+            "default",
+            "focus"
+          ]
+        }
+      ],
+      "evidenceId": "Storybook: StandardListing, SuperhostListing, CompactWithClose, MinimalRoom, BookingCard, PriceDetails, Matrix, Matrix, Matrix, Matrix; appearance:true, keyboard:true; ",
+      "reviewedAt": "2026-12-04T09:36:00.838Z",
+      "note": "",
+      "checklist": [
+        {
+          "id": "appearance",
+          "passed": true
+        },
+        {
+          "id": "keyboard",
+          "passed": true
+        }
+      ],
+      "examples": [
+        {
+          "story": "StandardListing",
+          "file": "src\\components\\Card\\Card.stories.tsx",
+          "props": {
+            "favorite": true,
+            "variant": "default"
+          }
+        },
+        {
+          "story": "SuperhostListing",
+          "file": "src\\components\\Card\\Card.stories.tsx",
+          "props": {
+            "badge": "superhost",
+            "favorite": true,
+            "variant": "default"
+          }
+        },
+        {
+          "story": "CompactWithClose",
+          "file": "src\\components\\Card\\Card.stories.tsx",
+          "props": {
+            "badge": "close",
+            "favorite": true,
+            "variant": "default"
+          }
+        },
+        {
+          "story": "MinimalRoom",
+          "file": "src\\components\\Card\\Card.stories.tsx",
+          "props": {
+            "favorite": false,
+            "variant": "default"
+          }
+        },
+        {
+          "story": "BookingCard",
+          "file": "src\\components\\Card\\Card.stories.tsx",
+          "props": {
+            "favorite": false,
+            "variant": "booking"
+          }
+        },
+        {
+          "story": "PriceDetails",
+          "file": "src\\components\\Card\\Card.stories.tsx",
+          "props": {
+            "favorite": false,
+            "variant": "horizontal"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src\\components\\Card\\Card.stories.tsx",
+          "props": {
+            "favorite": true,
+            "variant": "default"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src\\components\\Card\\Card.stories.tsx",
+          "props": {
+            "badge": "superhost",
+            "favorite": true,
+            "variant": "default"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src\\components\\Card\\Card.stories.tsx",
+          "props": {
+            "badge": "close",
+            "favorite": true,
+            "variant": "default"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src\\components\\Card\\Card.stories.tsx",
+          "props": {
+            "favorite": false,
+            "variant": "default"
+          }
+        }
+      ],
+      "behavior": {
+        "decision": "approved",
+        "codeHash": "26889cc079c46c98581df6846a1142316efcd8ef5e44e55a6d4fd6aa732c3ec8",
+        "cssHash": "2d8b7b3ad1f598b284e4b7a09041dcf11c0595a5741853babc3788fd46d37099",
+        "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de"
+      },
+      "visual": {
+        "decision": "approved",
+        "tokensHash": "71e6c1affa77015288e4d66e76cf9bb5535b8255d55132f384cfafc7ef841c6b"
+      }
+    }
+  },
+  "history": [
+    {
+      "component": "Button",
+      "record": {
+        "reviewVersion": 2,
+        "reviewer": "Hassan Yin Mei",
+        "source": {
+          "kind": "figma",
+          "ref": "https://www.figma.com/design/Gk7qj7N2Z6udi4cayuraA0/Hassan-Yin-Mei_Assignent2_Airbnb-UI-Kit?node-id=232-1522&m=dev"
+        },
+        "scope": [
+          {
+            "props": {},
+            "states": [
+              "default",
+              "hover",
+              "active",
+              "focus"
+            ]
+          }
+        ],
+        "evidenceId": "Storybook: Primary, Secondary, Tertiary, Loading, Disabled, Focus, Matrix; appearance:true, pointer:true, keyboard:true, api:false; Automated check result not linked in review",
+        "reviewedAt": "2026-12-02T15:34:07.798Z",
+        "note": "Automated check result not linked in review",
+        "checklist": [
+          {
+            "id": "appearance",
+            "passed": true
+          },
+          {
+            "id": "pointer",
+            "passed": true
+          },
+          {
+            "id": "keyboard",
+            "passed": true
+          },
+          {
+            "id": "api",
+            "passed": false
+          }
+        ],
+        "examples": [
+          {
+            "story": "Primary",
+            "file": "src\\components\\Button\\Button.stories.tsx",
+            "props": {}
+          },
+          {
+            "story": "Secondary",
+            "file": "src\\components\\Button\\Button.stories.tsx",
+            "props": {}
+          },
+          {
+            "story": "Tertiary",
+            "file": "src\\components\\Button\\Button.stories.tsx",
+            "props": {}
+          },
+          {
+            "story": "Loading",
+            "file": "src\\components\\Button\\Button.stories.tsx",
+            "props": {}
+          },
+          {
+            "story": "Disabled",
+            "file": "src\\components\\Button\\Button.stories.tsx",
+            "props": {}
+          },
+          {
+            "story": "Focus",
+            "file": "src\\components\\Button\\Button.stories.tsx",
+            "props": {}
+          },
+          {
+            "story": "Matrix",
+            "file": "src\\components\\Button\\Button.stories.tsx",
+            "props": {}
+          }
+        ],
+        "behavior": {
+          "decision": "rejected",
+          "codeHash": "f4adbcecdd0616b2012ca44e42f199060984dcbd8287308dfec7edb294c1fd5b",
+          "cssHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de"
+        },
+        "visual": {
+          "decision": "rejected",
+          "tokensHash": "44d576869f4b30913195237385f2e85e447f8e74fdcfcc7a83917457d140510c"
+        }
+      }
+    },
+    {
+      "component": "Button",
+      "record": {
+        "reviewVersion": 2,
+        "reviewer": "Hassan Yin Mei",
+        "source": {
+          "kind": "figma",
+          "ref": "https://www.figma.com/design/Gk7qj7N2Z6udi4cayuraA0/Hassan-Yin-Mei_Assignent2_Airbnb-UI-Kit?node-id=232-1522&m=dev"
+        },
+        "scope": [
+          {
+            "props": {},
+            "states": [
+              "default",
+              "hover",
+              "active",
+              "focus"
+            ]
+          }
+        ],
+        "evidenceId": "Storybook: Primary, Secondary, Tertiary, Loading, Disabled, Focus, Matrix; appearance:true, pointer:true, keyboard:true, api:false; Nothing went wrong",
+        "reviewedAt": "2026-12-02T15:37:06.509Z",
+        "note": "Nothing went wrong",
+        "checklist": [
+          {
+            "id": "appearance",
+            "passed": true
+          },
+          {
+            "id": "pointer",
+            "passed": true
+          },
+          {
+            "id": "keyboard",
+            "passed": true
+          },
+          {
+            "id": "api",
+            "passed": false
+          }
+        ],
+        "examples": [
+          {
+            "story": "Primary",
+            "file": "src\\components\\Button\\Button.stories.tsx",
+            "props": {}
+          },
+          {
+            "story": "Secondary",
+            "file": "src\\components\\Button\\Button.stories.tsx",
+            "props": {}
+          },
+          {
+            "story": "Tertiary",
+            "file": "src\\components\\Button\\Button.stories.tsx",
+            "props": {}
+          },
+          {
+            "story": "Loading",
+            "file": "src\\components\\Button\\Button.stories.tsx",
+            "props": {}
+          },
+          {
+            "story": "Disabled",
+            "file": "src\\components\\Button\\Button.stories.tsx",
+            "props": {}
+          },
+          {
+            "story": "Focus",
+            "file": "src\\components\\Button\\Button.stories.tsx",
+            "props": {}
+          },
+          {
+            "story": "Matrix",
+            "file": "src\\components\\Button\\Button.stories.tsx",
+            "props": {}
+          }
+        ],
+        "behavior": {
+          "decision": "rejected",
+          "codeHash": "f4adbcecdd0616b2012ca44e42f199060984dcbd8287308dfec7edb294c1fd5b",
+          "cssHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de"
+        },
+        "visual": {
+          "decision": "rejected",
+          "tokensHash": "44d576869f4b30913195237385f2e85e447f8e74fdcfcc7a83917457d140510c"
+        }
+      }
+    },
+    {
+      "component": "Button",
+      "record": {
+        "reviewVersion": 2,
+        "reviewer": "Hassan Yin Mei",
+        "source": {
+          "kind": "figma",
+          "ref": "https://www.figma.com/design/Gk7qj7N2Z6udi4cayuraA0/Hassan-Yin-Mei_Assignent2_Airbnb-UI-Kit?node-id=232-1522&m=dev"
+        },
+        "scope": [
+          {
+            "props": {},
+            "states": [
+              "default",
+              "hover",
+              "active"
+            ]
+          }
+        ],
+        "evidenceId": "Storybook: Primary, Secondary, Tertiary, Loading, Disabled, Focus, Matrix; appearance:true, pointer:true, keyboard:false, api:false; enter/space not working",
+        "reviewedAt": "2026-12-02T16:19:18.348Z",
+        "note": "enter/space not working",
+        "checklist": [
+          {
+            "id": "appearance",
+            "passed": true
+          },
+          {
+            "id": "pointer",
+            "passed": true
+          },
+          {
+            "id": "keyboard",
+            "passed": false
+          },
+          {
+            "id": "api",
+            "passed": false
+          }
+        ],
+        "examples": [
+          {
+            "story": "Primary",
+            "file": "src\\components\\Button\\Button.stories.tsx",
+            "props": {}
+          },
+          {
+            "story": "Secondary",
+            "file": "src\\components\\Button\\Button.stories.tsx",
+            "props": {}
+          },
+          {
+            "story": "Tertiary",
+            "file": "src\\components\\Button\\Button.stories.tsx",
+            "props": {}
+          },
+          {
+            "story": "Loading",
+            "file": "src\\components\\Button\\Button.stories.tsx",
+            "props": {}
+          },
+          {
+            "story": "Disabled",
+            "file": "src\\components\\Button\\Button.stories.tsx",
+            "props": {}
+          },
+          {
+            "story": "Focus",
+            "file": "src\\components\\Button\\Button.stories.tsx",
+            "props": {}
+          },
+          {
+            "story": "Matrix",
+            "file": "src\\components\\Button\\Button.stories.tsx",
+            "props": {}
+          }
+        ],
+        "behavior": {
+          "decision": "rejected",
+          "codeHash": "f4adbcecdd0616b2012ca44e42f199060984dcbd8287308dfec7edb294c1fd5b",
+          "cssHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de"
+        },
+        "visual": {
+          "decision": "rejected",
+          "tokensHash": "44d576869f4b30913195237385f2e85e447f8e74fdcfcc7a83917457d140510c"
+        }
+      }
+    }
+  ]
+}

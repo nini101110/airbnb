@@ -1,0 +1,1 @@
+{"schema_version":2,"title":"Airbnb Clone","locale":"en","pages":[{"name":"Home","path":"/","entry":"my-website/pages/HomePage.tsx","title":"Home"},{"name":"ListingDetail","path":"/stay","entry":"my-website/pages/ListingDetailPage.tsx","title":"Detail"}],"routes":["/","/stay"]}

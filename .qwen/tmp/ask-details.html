@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Question Details</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.6;
+    color: #1a1a1a;
+    background: #f8f8f8;
+    padding: 24px;
+    max-width: 900px;
+    margin: 0 auto;
+  }
+  h1 {
+    font-size: 28px;
+    margin-bottom: 8px;
+    color: #1a1a1a;
+  }
+  .intro {
+    font-size: 15px;
+    color: #666;
+    margin-bottom: 32px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid #e0e0e0;
+  }
+  .question {
+    background: white;
+    border-radius: 8px;
+    padding: 24px;
+    margin-bottom: 24px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+  }
+  .question-header {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+    margin-bottom: 16px;
+  }
+  .question-number {
+    font-size: 14px;
+    font-weight: 600;
+    color: #ff5a5f;
+    background: #fff0f0;
+    padding: 4px 10px;
+    border-radius: 4px;
+  }
+  .question-title {
+    font-size: 20px;
+    font-weight: 600;
+    color: #1a1a1a;
+  }
+  .section {
+    margin-bottom: 16px;
+  }
+  .section-title {
+    font-size: 13px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: #666;
+    margin-bottom: 8px;
+  }
+  .section p {
+    font-size: 15px;
+    color: #333;
+  }
+  .options {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .option {
+    border: 1px solid #e0e0e0;
+    border-radius: 6px;
+    padding: 14px 16px;
+    background: #fafafa;
+  }
+  .option-name {
+    font-weight: 600;
+    font-size: 15px;
+    color: #1a1a1a;
+    margin-bottom: 4px;
+  }
+  .option-desc {
+    font-size: 14px;
+    color: #555;
+  }
+  .recommendation {
+    background: #f0f7ff;
+    border-left: 3px solid #0077ff;
+    padding: 12px 16px;
+    margin-top: 16px;
+    border-radius: 0 6px 6px 0;
+  }
+  .recommendation-title {
+    font-size: 13px;
+    font-weight: 600;
+    color: #0077ff;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 6px;
+  }
+  .recommendation p {
+    font-size: 14px;
+    color: #333;
+  }
+  .differences {
+    font-size: 14px;
+    color: #555;
+    padding: 12px 16px;
+    background: #f5f5f5;
+    border-radius: 6px;
+    margin-top: 12px;
+  }
+  .differences strong {
+    color: #333;
+  }
+  code {
+    background: #f0f0f0;
+    padding: 2px 6px;
+    border-radius: 3px;
+    font-size: 13px;
+    font-family: "SF Mono", Monaco, monospace;
+  }
+</style>
+</head>
+<body>
+
+<h1>Question Details</h1>
+<p class="intro">This page explains each question, its options, and the impact of your choice. Read this before answering in the main chat.</p>
+
+<div class="question">
+  <div class="question-header">
+    <span class="question-number">Q1</span>
+    <span class="question-title">What is the name of your project/website?</span>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Background</div>
+    <p>Your project needs a name. This name appears in the browser tab title, page headings, and possibly in the header logo. It identifies your website to users.</p>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Options</div>
+    <div class="options">
+      <div class="option">
+        <div class="option-name">Airbnb Clone</div>
+        <div class="option-desc">This name says the project copies the Airbnb interface. It is honest about the purpose. It works for a school assignment or portfolio piece.</div>
+      </div>
+      <div class="option">
+        <div class="option-name">Stay Finder</div>
+        <div class="option-desc">This name describes what the site does. It sounds like a real product. It does not mention Airbnb. It works if you want the site to feel independent.</div>
+      </div>
+      <div class="option">
+        <div class="option-name">Weekend Stays</div>
+        <div class="option-desc">This name suggests short trips. It matches the example in the template file. It works if your site focuses on weekend getaways.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Differences and impact</div>
+    <div class="differences">
+      <p><strong>Browser tab:</strong> The name becomes the default tab title. For example, "Home | Airbnb Clone" or "Home | Stay Finder".</p>
+      <p style="margin-top: 8px;"><strong>Header logo:</strong> If the Figma design shows a text logo, this name may appear there. Your documents say the logo goes to <code>/</code>.</p>
+      <p style="margin-top: 8px;"><strong>Identity:</strong> "Airbnb Clone" is transparent. "Stay Finder" and "Weekend Stays" sound like standalone products.</p>
+    </div>
+  </div>
+
+  <div class="recommendation">
+    <div class="recommendation-title">Recommendation</div>
+    <p>Choose <strong>Airbnb Clone</strong> if this is a school assignment. It is honest and clear. Choose <strong>Stay Finder</strong> if you want a neutral product name. Choose <strong>Weekend Stays</strong> only if your site focuses on short trips.</p>
+  </div>
+</div>
+
+<div class="question">
+  <div class="question-header">
+    <span class="question-number">Q2</span>
+    <span class="question-title">Who is this website for?</span>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Background</div>
+    <p>Your documents describe a Home page with stays in Seoul and a listing detail page. They do not say who uses the site. This answer helps decide the voice, tone, and content priorities.</p>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Options</div>
+    <div class="options">
+      <div class="option">
+        <div class="option-name">Travelers</div>
+        <div class="option-desc">People who travel and need places to stay. This is the main Airbnb audience. It fits your Seoul stays and listing detail page.</div>
+      </div>
+      <div class="option">
+        <div class="option-name">Students</div>
+        <div class="option-desc">Students who want weekend trips. This is a narrower audience. It works if your assignment targets student users.</div>
+      </div>
+      <div class="option">
+        <div class="option-name">General public</div>
+        <div class="option-desc">Anyone who browses stays. This is the widest audience. It includes travelers, students, and others.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Differences and impact</div>
+    <div class="differences">
+      <p><strong>Voice and tone:</strong> Students may prefer casual language. Travelers and general public expect professional but friendly text.</p>
+      <p style="margin-top: 8px;"><strong>Content focus:</strong> Students may want cheap options. Travelers want variety. General public needs both.</p>
+      <p style="margin-top: 8px;"><strong>Assignment context:</strong> If your instructor expects a specific audience, choose that one. Otherwise, "Travelers" or "General public" fits the Airbnb style.</p>
+    </div>
+  </div>
+
+  <div class="recommendation">
+    <div class="recommendation-title">Recommendation</div>
+    <p>Choose <strong>Travelers</strong> if your site copies Airbnb's main use case. Choose <strong>General public</strong> if you want the widest audience. Choose <strong>Students</strong> only if your assignment requires it.</p>
+  </div>
+</div>
+
+<div class="question">
+  <div class="question-header">
+    <span class="question-number">Q3</span>
+    <span class="question-title">What route should the listing detail page use?</span>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Background</div>
+    <p>Your Home page is at <code>/</code>. Your listing detail page needs a route. The route is the URL path after your domain. For example, <code>/stay</code> becomes <code>yoursite.com/stay</code>.</p>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Options</div>
+    <div class="options">
+      <div class="option">
+        <div class="option-name">/stay</div>
+        <div class="option-desc">This route suggests one stay at a time. It is short and clear. It matches the template example (<code>/stay</code>).</div>
+      </div>
+      <div class="option">
+        <div class="option-name">/detail</div>
+        <div class="option-desc">This route suggests a detail page. It is generic. It works for any detail view, not just stays.</div>
+      </div>
+      <div class="option">
+        <div class="option-name">/listing</div>
+        <div class="option-desc">This route uses Airbnb's term "listing". It is specific to property rentals. It is longer than <code>/stay</code>.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Differences and impact</div>
+    <div class="differences">
+      <p><strong>URL length:</strong> <code>/stay</code> is 5 characters. <code>/detail</code> is 7 characters. <code>/listing</code> is 8 characters. Shorter routes are easier to type and remember.</p>
+      <p style="margin-top: 8px;"><strong>Meaning:</strong> <code>/stay</code> says "a place to stay". <code>/detail</code> says "more information". <code>/listing</code> says "a rental property".</p>
+      <p style="margin-top: 8px;"><strong>Future pages:</strong> If you add more pages later, <code>/detail</code> is generic and can reuse the pattern. <code>/stay</code> is specific to stays.</p>
+    </div>
+  </div>
+
+  <div class="recommendation">
+    <div class="recommendation-title">Recommendation</div>
+    <p>Choose <strong>/stay</strong> if you want a short, clear route that matches the template. Choose <strong>/detail</strong> if you want a generic route for any detail page. Choose <strong>/listing</strong> if you want to match Airbnb's terminology.</p>
+  </div>
+</div>
+
+<div class="question">
+  <div class="question-header">
+    <span class="question-number">Q4</span>
+    <span class="question-title">How should the website talk?</span>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Background</div>
+    <p>Your documents list exact words for buttons, labels, and headings. They do not say how the website should sound overall. This answer decides the voice for any new text the site needs.</p>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Options</div>
+    <div class="options">
+      <div class="option">
+        <div class="option-name">Friendly and casual</div>
+        <div class="option-desc">This tone is warm and approachable. It uses contractions ("you'll", "don't"). It feels like Airbnb's real voice. It says "Thanks!" not "Thank you".</div>
+      </div>
+      <div class="option">
+        <div class="option-name">Professional</div>
+        <div class="option-desc">This tone is clean and business-like. It uses full words ("you will", "do not"). It feels formal and trustworthy. It says "Thank you" not "Thanks!".</div>
+      </div>
+      <div class="option">
+        <div class="option-name">Minimal</div>
+        <div class="option-desc">This tone uses short, direct text. It removes extra words. It shows only what is needed. It feels modern and efficient.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Differences and impact</div>
+    <div class="differences">
+      <p><strong>Demo message:</strong> Your "Reserve" button shows a demo message. Friendly: "Thanks! This is a demo — no booking was made." Professional: "Thank you. This is a demo. No booking was made." Minimal: "Demo only. No booking made."</p>
+      <p style="margin-top: 8px;"><strong>Empty states:</strong> If a section has no data, the tone decides how to say it. Friendly: "No stays found yet!" Professional: "No stays available." Minimal: "No stays."</p>
+      <p style="margin-top: 8px;"><strong>Match with Figma:</strong> Your Figma file uses mixed Korean and English text. The tone should match the English parts. Airbnb's real tone is friendly and casual.</p>
+    </div>
+  </div>
+
+  <div class="recommendation">
+    <div class="recommendation-title">Recommendation</div>
+    <p>Choose <strong>Friendly and casual</strong> to match Airbnb's real voice. Choose <strong>Professional</strong> if you want a formal tone. Choose <strong>Minimal</strong> if you want very short text.</p>
+  </div>
+</div>
+
+</body>
+</html>

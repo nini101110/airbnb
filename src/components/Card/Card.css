@@ -1,0 +1,245 @@
+/* Card — Airbnb UI Kit. Semantic/layout tokens only. */
+.ds-card {
+  display: flex;
+  flex-direction: column;
+  background: var(--color-bg);
+  border-radius: var(--radius-lg);
+  box-shadow: 0 calc(var(--spacing) * 1.5) calc(var(--spacing) * 4) rgba(0, 0, 0, 0.12);
+  font-family: var(--font-sans);
+  color: var(--color-text);
+  overflow: hidden;
+}
+
+.ds-card:focus-visible {
+  outline: 2px solid var(--color-text);
+  outline-offset: 2px;
+}
+
+/* ── Image area ── */
+.ds-card__image-wrap {
+  position: relative;
+  width: 100%;
+  background: var(--color-neutral-06);
+  overflow: hidden;
+}
+
+.ds-card__image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.ds-card__image-placeholder {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  background: var(--color-neutral-06);
+}
+
+/* ── Badge (Superhost / Close) ── */
+.ds-card__badge {
+  position: absolute;
+  top: calc(var(--spacing) * 3);
+  left: calc(var(--spacing) * 3);
+  z-index: 1;
+}
+
+.ds-card__badge--superhost {
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-size: var(--text-body-2);
+  font-weight: var(--font-weight-medium);
+  padding: calc(var(--spacing) * 1) calc(var(--spacing) * 2.5);
+  border-radius: calc(var(--spacing) * 1);
+}
+
+.ds-card__badge--close {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: calc(var(--spacing) * 8);
+  height: calc(var(--spacing) * 8);
+  border-radius: 50%;
+  background: var(--color-bg);
+  color: var(--color-text);
+  border: none;
+  cursor: pointer;
+  padding: 0;
+}
+
+/* ── Favorite heart ── */
+.ds-card__favorite {
+  position: absolute;
+  top: calc(var(--spacing) * 3);
+  right: calc(var(--spacing) * 3);
+  z-index: 1;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  color: var(--color-bg);
+  filter: drop-shadow(0 1px 2px rgba(0,0,0,0.3));
+}
+
+/* ── Pagination dots ── */
+.ds-card__pagination {
+  position: absolute;
+  bottom: calc(var(--spacing) * 3);
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: calc(var(--spacing) * 1.5);
+  z-index: 1;
+}
+
+.ds-card__pagination-dot {
+  width: calc(var(--spacing) * 1.5);
+  height: calc(var(--spacing) * 1.5);
+  border-radius: 50%;
+  background: var(--color-bg);
+  opacity: 0.5;
+}
+
+.ds-card__pagination-dot--active {
+  opacity: 1;
+}
+
+/* ── Content ── */
+.ds-card__content {
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--spacing) * 1);
+  padding: calc(var(--spacing) * 3) calc(var(--spacing) * 4);
+}
+
+.ds-card__title {
+  font-size: var(--text-body-1);
+  font-weight: var(--font-weight-medium);
+  line-height: 1.3;
+  color: var(--color-text);
+  margin: 0;
+}
+
+.ds-card__subtitle {
+  font-size: var(--text-body-2);
+  color: var(--color-text-secondary);
+  margin: 0;
+}
+
+/* ── Rating ── */
+.ds-card__rating {
+  display: inline-flex;
+  align-items: center;
+  gap: calc(var(--spacing) * 1);
+  font-size: var(--text-body-2);
+  font-weight: var(--font-weight-medium);
+}
+
+.ds-card__rating svg {
+  flex: none;
+}
+
+/* ── Footer ── */
+.ds-card__footer {
+  padding: 0 calc(var(--spacing) * 4) calc(var(--spacing) * 4);
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--spacing) * 1);
+}
+
+/* ── Horizontal variant (small image + text side by side) ── */
+.ds-card--horizontal {
+  flex-direction: row;
+  gap: calc(var(--spacing) * 3);
+  padding: calc(var(--spacing) * 3);
+}
+
+.ds-card--horizontal .ds-card__image-wrap {
+  width: calc(var(--spacing) * 30);
+  height: calc(var(--spacing) * 30);
+  flex: none;
+  border-radius: calc(var(--spacing) * 2);
+}
+
+.ds-card--horizontal .ds-card__content {
+  flex: 1;
+  padding: 0;
+}
+
+/* ── Booking variant (price breakdown) ── */
+.ds-card--booking .ds-card__content {
+  padding: calc(var(--spacing) * 4);
+}
+
+.ds-card__price-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  padding: calc(var(--spacing) * 2) 0;
+  border-bottom: 1px solid var(--color-border);
+  font-size: var(--text-body-2);
+}
+
+.ds-card__price-row:last-child {
+  border-bottom: none;
+  font-weight: var(--font-weight-medium);
+  font-size: var(--text-body-1);
+  padding-top: calc(var(--spacing) * 3);
+}
+
+.ds-card__price-label {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.ds-card__price-value--discount {
+  color: var(--color-success);
+}
+
+.ds-card__price--strikethrough {
+  text-decoration: line-through;
+  color: var(--color-text-secondary);
+  margin-right: calc(var(--spacing) * 2);
+}
+
+.ds-card__price--current {
+  font-weight: var(--font-weight-medium);
+}
+
+/* ── Date table (booking card) ── */
+.ds-card__date-table {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border: 1px solid var(--color-border);
+  border-radius: calc(var(--spacing) * 2);
+  overflow: hidden;
+  margin: calc(var(--spacing) * 3) 0;
+}
+
+.ds-card__date-cell {
+  padding: calc(var(--spacing) * 2) calc(var(--spacing) * 3);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.ds-card__date-cell:nth-child(odd) {
+  border-right: 1px solid var(--color-border);
+}
+
+.ds-card__date-cell:last-child,
+.ds-card__date-cell:nth-last-child(2):nth-child(odd) {
+  border-bottom: none;
+}
+
+.ds-card__date-label {
+  font-size: calc(var(--spacing) * 2.5);
+  font-weight: var(--font-weight-medium);
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  color: var(--color-text);
+}
+
+.ds-card__date-value {
+  font-size: var(--text-body-2);
+  color: var(--color-text);
+}

@@ -1,0 +1,62 @@
+/* Link — Airbnb UI Kit. Semantic/layout tokens only. */
+.ds-link {
+  display: inline-flex;
+  align-items: center;
+  gap: calc(var(--spacing) * 1);
+  font-family: var(--font-sans);
+  font-size: var(--text-body-2);
+  font-weight: var(--font-weight-medium);
+  line-height: var(--leading-normal);
+  color: var(--color-info);
+  text-decoration: none;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+}
+
+.ds-link--md {
+  font-size: var(--text-body-1);
+}
+
+.ds-link:hover {
+  text-decoration: underline;
+  text-underline-offset: calc(var(--spacing) * 0.75);
+}
+
+.ds-link:active {
+  color: var(--color-primary-hover);
+}
+
+/* In-sentence links are always underlined so color alone is not the only cue (WCAG 1.4.1). */
+.ds-link--inline {
+  display: inline;
+  font-size: inherit;
+  text-decoration: underline;
+  text-underline-offset: calc(var(--spacing) * 0.75);
+}
+
+.ds-link:focus-visible {
+  outline: var(--border-width-thick) solid var(--color-text);
+  outline-offset: var(--border-width-thin);
+}
+
+.ds-link--disabled,
+.ds-link--disabled:hover {
+  color: var(--color-text-disabled);
+  text-decoration: none;
+  cursor: not-allowed;
+}
+
+.ds-link__icon {
+  flex: none;
+  display: inline-flex;
+}
+
+.ds-link__sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
