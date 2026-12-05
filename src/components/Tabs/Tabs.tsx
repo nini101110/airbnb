@@ -2,8 +2,9 @@ import { forwardRef, useId, useRef, useState } from "react";
 import type { HTMLAttributes, KeyboardEvent, ReactNode } from "react";
 import "./Tabs.css";
 import { useText } from "../../lib/i18n";
+import { imageUrl } from "../../assets/images";
 
-export type TabsVariant = "line" | "contained";
+export type TabsVariant = "line" | "contained" | "tile";
 export type TabsSize = "sm" | "md";
 export type TabsOrientation = "horizontal" | "vertical";
 
@@ -12,6 +13,8 @@ export interface TabItem {
   label: string;
   content: ReactNode;
   disabled?: boolean;
+  iconSrc?: string;
+  iconAlt?: string;
 }
 
 export interface TabsProps extends HTMLAttributes<HTMLDivElement> {
@@ -99,7 +102,16 @@ export const Tabs = forwardRef<HTMLDivElement, TabsProps>(function Tabs(
               onClick={() => select(item.id)}
               onKeyDown={(e) => onKeyDown(e, i)}
             >
-              {item.label}
+              {variant === "tile" && item.iconSrc && (
+                <span className="ds-tabs__tile-icon">
+                  <img src={imageUrl(item.iconSrc)} alt={item.iconAlt ?? ""} width={48} height={48} />
+                </span>
+              )}
+              {variant === "tile" ? (
+                <span className="ds-tabs__tile-label">{item.label}</span>
+              ) : (
+                item.label
+              )}
             </button>
           );
         })}

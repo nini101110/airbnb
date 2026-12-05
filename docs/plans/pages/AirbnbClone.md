@@ -1,7 +1,7 @@
 ---
 kind: page
 site: AirbnbClone
-revision: 30
+revision: 32
 status: approved
 source_ref: my-docs/specs/plan.md; my-website/figma/Home.png; my-website/figma/ListingDetail.png
 facts_complete: true
@@ -34,9 +34,9 @@ open_questions: 0
       "tokensHash": "71e6c1affa77015288e4d66e76cf9bb5535b8255d55132f384cfafc7ef841c6b"
     },
     "Tabs": {
-      "codeHash": "17af55844dab84a292b5a4b3ea3587668bca8655d20a3e1cb3856d96a4963ba4",
-      "cssHash": "0a09328c73b881c3275b61a03e9b0608101c65241adda164c5ffa3901f110398",
-      "dependencyHash": "dcda0b203f9ec5f15cd91deb26aba4eb696a7919d711208c24901dd43cf83894",
+      "codeHash": "989ae63895f66efb571accd9d890f4e12a0af618b7591062e3a558396caf7288",
+      "cssHash": "53cc5288758bd2ac01085a7a3647a16e9df1ff9bb27cfcd29d2184f4d5ad22f7",
+      "dependencyHash": "06e9100df48e831008060514654e67906ca46046d38151c937c9c43b9fe5188a",
       "tokensHash": "71e6c1affa77015288e4d66e76cf9bb5535b8255d55132f384cfafc7ef841c6b"
     },
     "Tag": {
@@ -124,37 +124,6 @@ open_questions: 0
               ]
             },
             {
-              "id": "hero-icons",
-              "group": true,
-              "children": [
-                {
-                  "id": "icon-all",
-                  "image": "typeall",
-                  "alt": "All"
-                },
-                {
-                  "id": "icon-homes",
-                  "image": "typehomes",
-                  "alt": "Homes"
-                },
-                {
-                  "id": "icon-hotels",
-                  "image": "typehotels",
-                  "alt": "Hotels"
-                },
-                {
-                  "id": "icon-experiences",
-                  "image": "typeexperiences",
-                  "alt": "Experiences"
-                },
-                {
-                  "id": "icon-services",
-                  "image": "typeservices",
-                  "alt": "Services"
-                }
-              ]
-            },
-            {
               "id": "service-tabs",
               "component": "Tabs",
               "props": {
@@ -162,30 +131,41 @@ open_questions: 0
                   {
                     "id": "all",
                     "label": "All",
-                    "content": null
+                    "content": null,
+                    "iconSrc": "typeall",
+                    "iconAlt": "All"
                   },
                   {
                     "id": "homes",
                     "label": "Homes",
-                    "content": null
+                    "content": null,
+                    "iconSrc": "typehomes",
+                    "iconAlt": "Homes"
                   },
                   {
                     "id": "hotels",
                     "label": "Hotels",
-                    "content": null
+                    "content": null,
+                    "iconSrc": "typehotels",
+                    "iconAlt": "Hotels"
                   },
                   {
                     "id": "experience",
                     "label": "Experience",
-                    "content": null
+                    "content": null,
+                    "iconSrc": "typeexperiences",
+                    "iconAlt": "Experience"
                   },
                   {
                     "id": "services",
                     "label": "Services",
-                    "content": null
+                    "content": null,
+                    "iconSrc": "typeservices",
+                    "iconAlt": "Services"
                   }
                 ],
-                "defaultTab": "all"
+                "defaultTab": "all",
+                "variant": "tile"
               },
               "bindings": {
                 "onTabChange": {
@@ -198,16 +178,15 @@ open_questions: 0
               ]
             },
             {
-              "id": "search-bar",
-              "component": "Search",
+              "id": "hero-search",
+              "component": "Navigation",
               "props": {
-                "size": "lg",
-                "label": "Search stays"
-              },
-              "bindings": {
-                "onClear": {
-                  "name": "handleSearchClear",
-                  "purpose": "Clear search input"
+                "variant": "detailed",
+                "searchFields": {
+                  "where": "Search destinations",
+                  "checkin": "Add dates",
+                  "checkout": "Add dates",
+                  "who": "Add guests"
                 }
               },
               "states": [
@@ -2770,13 +2749,6 @@ open_questions: 0
           "height": "100%",
           "object-fit": "cover",
           "z-index": "-1"
-        },
-        "hero-icons": {
-          "display": "flex",
-          "flex-direction": "row",
-          "align-items": "center",
-          "justify-content": "center",
-          "gap": "calc(var(--spacing) * 6)"
         }
       },
       "media": []

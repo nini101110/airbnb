@@ -70,10 +70,3 @@
   object-fit: cover;
   z-index: -1;
 }
-.page-Home__hero-icons {
-  display: flex;
-  flex-direction: row;
-  align-items: center;
-  justify-content: center;
-  gap: calc(var(--spacing) * 6);
-}

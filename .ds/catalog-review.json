@@ -738,6 +738,64 @@
         "decision": "approved",
         "tokensHash": "71e6c1affa77015288e4d66e76cf9bb5535b8255d55132f384cfafc7ef841c6b"
       }
+    },
+    "Tabs": {
+      "reviewVersion": 2,
+      "reviewer": "Student",
+      "source": {
+        "kind": "spec",
+        "ref": "docs/plans/components/Tabs-tile.md"
+      },
+      "scope": [
+        {
+          "props": {
+            "variant": "line"
+          },
+          "states": [
+            "default"
+          ]
+        },
+        {
+          "props": {
+            "variant": "contained"
+          },
+          "states": [
+            "default"
+          ]
+        },
+        {
+          "props": {
+            "variant": "tile"
+          },
+          "states": [
+            "default"
+          ]
+        }
+      ],
+      "evidenceId": "Added tile variant for service tabs",
+      "reviewedAt": "2026-12-05T22:07:27.420Z",
+      "note": "Added tile variant with icon support for hero service tabs",
+      "checklist": [
+        {
+          "id": "appearance",
+          "passed": true
+        },
+        {
+          "id": "keyboard",
+          "passed": true
+        }
+      ],
+      "examples": [],
+      "behavior": {
+        "decision": "approved",
+        "codeHash": "989ae63895f66efb571accd9d890f4e12a0af618b7591062e3a558396caf7288",
+        "cssHash": "53cc5288758bd2ac01085a7a3647a16e9df1ff9bb27cfcd29d2184f4d5ad22f7",
+        "dependencyHash": "06e9100df48e831008060514654e67906ca46046d38151c937c9c43b9fe5188a"
+      },
+      "visual": {
+        "decision": "approved",
+        "tokensHash": "71e6c1affa77015288e4d66e76cf9bb5535b8255d55132f384cfafc7ef841c6b"
+      }
     }
   },
   "history": [
