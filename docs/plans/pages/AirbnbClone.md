@@ -1,7 +1,7 @@
 ---
 kind: page
 site: AirbnbClone
-revision: 25
+revision: 28
 status: approved
 source_ref: my-docs/specs/plan.md; my-website/figma/Home.png; my-website/figma/ListingDetail.png
 facts_complete: true
@@ -101,7 +101,7 @@ open_questions: 0
           ]
         },
         {
-          "id": "hero-title-section",
+          "id": "hero",
           "items": [
             {
               "image": "start-your-trip-with-airbnb",
@@ -122,12 +122,7 @@ open_questions: 0
               "states": [
                 "default"
               ]
-            }
-          ]
-        },
-        {
-          "id": "service-icons",
-          "items": [
+            },
             {
               "id": "icon-all",
               "image": "typeall",
@@ -152,12 +147,7 @@ open_questions: 0
               "id": "icon-services",
               "image": "typeservices",
               "alt": "Services"
-            }
-          ]
-        },
-        {
-          "id": "hero",
-          "items": [
+            },
             {
               "id": "service-tabs",
               "component": "Tabs",
@@ -2709,11 +2699,15 @@ open_questions: 0
           "max-width": "90%"
         },
         "hero": {
-          "display": "flex",
+          "position": "relative",
+          "min-height": "calc(var(--spacing) * 106)",
           "flex-direction": "column",
           "align-items": "center",
+          "justify-content": "center",
+          "overflow": "hidden",
           "gap": "calc(var(--spacing) * 3)",
-          "padding-block": "calc(var(--spacing) * 4)"
+          "padding-block": "calc(var(--spacing) * 8)",
+          "display": "flex"
         },
         "reservations-title": {
           "display": "flex",
@@ -2770,23 +2764,6 @@ open_questions: 0
           "height": "100%",
           "object-fit": "cover",
           "z-index": "-1"
-        },
-        "hero-title-section": {
-          "position": "relative",
-          "min-height": "calc(var(--spacing) * 100)",
-          "display": "flex",
-          "flex-direction": "column",
-          "align-items": "center",
-          "justify-content": "center",
-          "overflow": "hidden",
-          "padding-block": "calc(var(--spacing) * 8)"
-        },
-        "service-icons": {
-          "display": "flex",
-          "flex-direction": "row",
-          "align-items": "center",
-          "justify-content": "center",
-          "gap": "calc(var(--spacing) * 6)"
         }
       },
       "media": []

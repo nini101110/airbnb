@@ -4,11 +4,15 @@
   max-width: 90%;
 }
 .page-Home__hero {
-  display: flex;
+  position: relative;
+  min-height: calc(var(--spacing) * 106);
   flex-direction: column;
   align-items: center;
+  justify-content: center;
+  overflow: hidden;
   gap: calc(var(--spacing) * 3);
-  padding-block: calc(var(--spacing) * 4);
+  padding-block: calc(var(--spacing) * 8);
+  display: flex;
 }
 .page-Home__reservations-title {
   display: flex;
@@ -65,21 +69,4 @@
   height: 100%;
   object-fit: cover;
   z-index: -1;
-}
-.page-Home__hero-title-section {
-  position: relative;
-  min-height: calc(var(--spacing) * 100);
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  overflow: hidden;
-  padding-block: calc(var(--spacing) * 8);
-}
-.page-Home__service-icons {
-  display: flex;
-  flex-direction: row;
-  align-items: center;
-  justify-content: center;
-  gap: calc(var(--spacing) * 6);
 }
