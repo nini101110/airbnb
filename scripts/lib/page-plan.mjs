@@ -19,6 +19,10 @@ function requirePagePlanApproval(plan) {
 }
 export function eachUse(page, visit) {
   const walk = (use) => {
+    if (Object.hasOwn(use, "group")) {
+      for (const child of use.children ?? []) if (typeof child !== "string") walk(child);
+      return;
+    }
     if (Object.hasOwn(use, "image")) return;
     visit(use);
     for (const child of use.children ?? []) if (typeof child !== "string") walk(child);
@@ -28,6 +32,10 @@ export function eachUse(page, visit) {
 
 export function eachImage(page, visit) {
   const walk = (item) => {
+    if (Object.hasOwn(item, "group")) {
+      for (const child of item.children ?? []) if (typeof child !== "string") walk(child);
+      return;
+    }
     if (Object.hasOwn(item, "image")) { visit(item); return; }
     for (const child of item.children ?? []) if (typeof child !== "string") walk(child);
   };
@@ -70,7 +78,7 @@ export function readPagePlan(root, filename, { approved = true } = {}) {
     need(staticRoute(page.path) && !paths.has(page.path), "Each page needs its own fixed URL path. Dynamic parameters and a slash at the end are not supported."); paths.add(page.path);
     need(text(page.evidence) && text(page.responsive), "Fill in the screen/behavior source (evidence) and the responsive note.");
     need(Array.isArray(page.sections) && page.sections.length > 0, "Needs a list of sections.");
-    const sections = new Set(), items = new Set(), imageIds = new Set();
+    const sections = new Set(), items = new Set(), imageIds = new Set(), groupIds = new Set();
     for (const section of page.sections) {
       keys(section, ["id", "tag", "items", "bindings"]);
       need(id(section.id) && !sections.has(section.id) && section.id !== "root", "Each section needs its own id, and it cannot be root."); sections.add(section.id);
@@ -91,6 +99,19 @@ export function readPagePlan(root, filename, { approved = true } = {}) {
         need(imageName(item.image), "Image names must be kebab-case names from my-assets/images, not URLs or file paths.");
         need(images.has(item.image), `Image "${item.image}" was not found in my-assets/images. Run pnpm assets and use the exact name, or remove the image from the plan.`);
         need(typeof item.alt === "string" && (item.alt === "" || text(item.alt)) && !/[\u0000-\u001f]/.test(item.alt), `Image "${item.image}" needs an explicit alt string. Use meaningful text, or "" only when the image is decorative.`);
+        return;
+      }
+      if (Object.hasOwn(item, "group")) {
+        keys(item, ["id", "group", "children"]);
+        need(item.group === true, "group must be true.");
+        need(id(item.id) && item.id !== "root" && !sections.has(item.id) && !items.has(item.id), "Each group needs its own kebab-case id.");
+        items.add(item.id);
+        groupIds.add(item.id);
+        need(Array.isArray(item.children) && item.children.length > 0, "Each group needs children.");
+        for (const child of item.children) {
+          need(typeof child === "string" || object(child), "Each group child must be text, a catalog part, or an image.");
+          if (typeof child !== "string") validateItem(child);
+        }
         return;
       }
       keys(item, ["id", "component", "props", "bindings", "children", "states"]);
@@ -115,7 +136,7 @@ export function readPagePlan(root, filename, { approved = true } = {}) {
     for (const media of page.media ?? []) { keys(media, ["minWidth", "layout"]); need(Number.isInteger(media.minWidth) && media.minWidth > 0 && media.minWidth < 10000, "Give a valid breakpoint (minWidth)."); }
     page.layout ??= {};
     for (const layout of [page.layout, ...(page.media ?? []).map((m) => m.layout)]) {
-      need(object(layout) && Object.keys(layout).every((s) => s === "root" || sections.has(s) || imageIds.has(s)), "layout can only name root, sections or image ids from the plan.");
+      need(object(layout) && Object.keys(layout).every((s) => s === "root" || sections.has(s) || imageIds.has(s) || groupIds.has(s)), "layout can only name root, sections, image ids, or group ids from the plan.");
     }
   }
   need(paths.has("/"), "The site needs a / page.");

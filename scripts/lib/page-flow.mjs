@@ -47,6 +47,7 @@ export async function pageCatalog(root, plan) {
 }
 
 function itemMarkup(page, use) {
+  if (Object.hasOwn(use, "group")) return `<div key=${json(use.id)} className=${json(`page-${page.name}__${use.id}`)}>${(use.children ?? []).map((child) => typeof child === "string" ? `{${json(child)}}` : itemMarkup(page, child)).join("")}</div>`;
   if (Object.hasOwn(use, "image")) return `<img key=${json(use.id)} className=${json(`page-${page.name}__${use.id}`)} src={imageUrl(${json(use.image)})} alt={${json(use.alt)}} />`;
   const attrs = [`key=${json(use.id)}`, ...Object.entries(use.props).map(([key, value]) => `${key}={${json(value)}}`), ...Object.entries(use.bindings ?? {}).map(([key, binding]) => `${key}={${binding.name}}`)];
   const children = (use.children ?? []).map((child) => typeof child === "string" ? `{${json(child)}}` : itemMarkup(page, child)).join("");

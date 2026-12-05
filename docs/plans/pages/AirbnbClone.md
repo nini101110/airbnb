@@ -1,7 +1,7 @@
 ---
 kind: page
 site: AirbnbClone
-revision: 29
+revision: 30
 status: approved
 source_ref: my-docs/specs/plan.md; my-website/figma/Home.png; my-website/figma/ListingDetail.png
 facts_complete: true
@@ -124,6 +124,37 @@ open_questions: 0
               ]
             },
             {
+              "id": "hero-icons",
+              "group": true,
+              "children": [
+                {
+                  "id": "icon-all",
+                  "image": "typeall",
+                  "alt": "All"
+                },
+                {
+                  "id": "icon-homes",
+                  "image": "typehomes",
+                  "alt": "Homes"
+                },
+                {
+                  "id": "icon-hotels",
+                  "image": "typehotels",
+                  "alt": "Hotels"
+                },
+                {
+                  "id": "icon-experiences",
+                  "image": "typeexperiences",
+                  "alt": "Experiences"
+                },
+                {
+                  "id": "icon-services",
+                  "image": "typeservices",
+                  "alt": "Services"
+                }
+              ]
+            },
+            {
               "id": "service-tabs",
               "component": "Tabs",
               "props": {
@@ -182,36 +213,6 @@ open_questions: 0
               "states": [
                 "default"
               ]
-            }
-          ]
-        },
-        {
-          "id": "service-icons",
-          "items": [
-            {
-              "id": "icon-all",
-              "image": "typeall",
-              "alt": "All"
-            },
-            {
-              "id": "icon-homes",
-              "image": "typehomes",
-              "alt": "Homes"
-            },
-            {
-              "id": "icon-hotels",
-              "image": "typehotels",
-              "alt": "Hotels"
-            },
-            {
-              "id": "icon-experiences",
-              "image": "typeexperiences",
-              "alt": "Experiences"
-            },
-            {
-              "id": "icon-services",
-              "image": "typeservices",
-              "alt": "Services"
             }
           ]
         },
@@ -2770,13 +2771,12 @@ open_questions: 0
           "object-fit": "cover",
           "z-index": "-1"
         },
-        "service-icons": {
+        "hero-icons": {
           "display": "flex",
           "flex-direction": "row",
           "align-items": "center",
           "justify-content": "center",
-          "gap": "calc(var(--spacing) * 6)",
-          "padding-block": "calc(var(--spacing) * 3)"
+          "gap": "calc(var(--spacing) * 6)"
         }
       },
       "media": []
