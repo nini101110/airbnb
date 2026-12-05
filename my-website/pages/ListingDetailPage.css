@@ -1,12 +1,15 @@
 .page-ListingDetail {
   margin-inline: auto;
   overflow: hidden;
+  max-width: 90%;
 }
 .page-ListingDetail__title-actions {
   display: flex;
   align-items: center;
   justify-content: space-between;
   padding-block: calc(var(--spacing) * 4);
+  max-width: 60%;
+  margin-inline: 0;
 }
 .page-ListingDetail__gallery {
   display: grid;
@@ -19,6 +22,7 @@
   display: flex;
   flex-direction: column;
   gap: calc(var(--spacing) * 4);
+  max-width: 55%;
 }
 .page-ListingDetail__bedrooms-title {
   display: flex;
@@ -36,6 +40,7 @@
   position: sticky;
   top: calc(var(--spacing) * 2);
   align-self: start;
+  max-width: 35%;
 }
 .page-ListingDetail__inspiration-title {
   display: flex;

@@ -1,6 +1,7 @@
 .page-Home {
   margin-inline: auto;
   overflow: hidden;
+  max-width: 90%;
 }
 .page-Home__hero {
   display: flex;

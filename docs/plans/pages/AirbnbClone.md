@@ -1,7 +1,7 @@
 ---
 kind: page
 site: AirbnbClone
-revision: 14
+revision: 17
 status: approved
 source_ref: my-docs/specs/plan.md; my-website/figma/Home.png; my-website/figma/ListingDetail.png
 facts_complete: true
@@ -399,6 +399,66 @@ open_questions: 0
               "states": [
                 "default"
               ]
+            },
+            {
+              "id": "stay-chip-motel",
+              "component": "Tag",
+              "props": {
+                "tone": "neutral",
+                "size": "md"
+              },
+              "children": [
+                "Motel"
+              ],
+              "bindings": {
+                "onClick": {
+                  "name": "handleChipClick",
+                  "purpose": "Select chip; chip becomes selected"
+                }
+              },
+              "states": [
+                "default"
+              ]
+            },
+            {
+              "id": "stay-chip-guesthouse",
+              "component": "Tag",
+              "props": {
+                "tone": "neutral",
+                "size": "md"
+              },
+              "children": [
+                "Guesthouse"
+              ],
+              "bindings": {
+                "onClick": {
+                  "name": "handleChipClick",
+                  "purpose": "Select chip; chip becomes selected"
+                }
+              },
+              "states": [
+                "default"
+              ]
+            },
+            {
+              "id": "stay-chip-resort",
+              "component": "Tag",
+              "props": {
+                "tone": "neutral",
+                "size": "md"
+              },
+              "children": [
+                "Resort"
+              ],
+              "bindings": {
+                "onClick": {
+                  "name": "handleChipClick",
+                  "purpose": "Select chip; chip becomes selected"
+                }
+              },
+              "states": [
+                "default"
+              ]
             }
           ]
         },
@@ -410,7 +470,7 @@ open_questions: 0
               "component": "Card",
               "props": {
                 "variant": "default",
-                "favorite": false
+                "favorite": true
               },
               "children": [
                 {
@@ -494,7 +554,7 @@ open_questions: 0
               "component": "Card",
               "props": {
                 "variant": "default",
-                "favorite": false
+                "favorite": true
               },
               "children": [
                 {
@@ -578,7 +638,7 @@ open_questions: 0
               "component": "Card",
               "props": {
                 "variant": "default",
-                "favorite": false
+                "favorite": true
               },
               "children": [
                 {
@@ -662,7 +722,7 @@ open_questions: 0
               "component": "Card",
               "props": {
                 "variant": "default",
-                "favorite": false
+                "favorite": true
               },
               "children": [
                 {
@@ -746,7 +806,7 @@ open_questions: 0
               "component": "Card",
               "props": {
                 "variant": "default",
-                "favorite": false
+                "favorite": true
               },
               "children": [
                 {
@@ -830,7 +890,7 @@ open_questions: 0
               "component": "Card",
               "props": {
                 "variant": "default",
-                "favorite": false
+                "favorite": true
               },
               "children": [
                 {
@@ -914,7 +974,7 @@ open_questions: 0
               "component": "Card",
               "props": {
                 "variant": "default",
-                "favorite": false
+                "favorite": true
               },
               "children": [
                 {
@@ -998,7 +1058,7 @@ open_questions: 0
               "component": "Card",
               "props": {
                 "variant": "default",
-                "favorite": false
+                "favorite": true
               },
               "children": [
                 {
@@ -1082,7 +1142,7 @@ open_questions: 0
               "component": "Card",
               "props": {
                 "variant": "default",
-                "favorite": false
+                "favorite": true
               },
               "children": [
                 {
@@ -1166,7 +1226,7 @@ open_questions: 0
               "component": "Card",
               "props": {
                 "variant": "default",
-                "favorite": false
+                "favorite": true
               },
               "children": [
                 {
@@ -1250,7 +1310,7 @@ open_questions: 0
               "component": "Card",
               "props": {
                 "variant": "default",
-                "favorite": false
+                "favorite": true
               },
               "children": [
                 {
@@ -1334,7 +1394,7 @@ open_questions: 0
               "component": "Card",
               "props": {
                 "variant": "default",
-                "favorite": false
+                "favorite": true
               },
               "children": [
                 {
@@ -2604,7 +2664,8 @@ open_questions: 0
       "layout": {
         "root": {
           "margin-inline": "auto",
-          "overflow": "hidden"
+          "overflow": "hidden",
+          "max-width": "90%"
         },
         "hero": {
           "display": "flex",
@@ -4494,13 +4555,16 @@ open_questions: 0
       "layout": {
         "root": {
           "margin-inline": "auto",
-          "overflow": "hidden"
+          "overflow": "hidden",
+          "max-width": "90%"
         },
         "title-actions": {
           "display": "flex",
           "align-items": "center",
           "justify-content": "space-between",
-          "padding-block": "calc(var(--spacing) * 4)"
+          "padding-block": "calc(var(--spacing) * 4)",
+          "max-width": "60%",
+          "margin-inline": "0"
         },
         "gallery": {
           "display": "grid",
@@ -4512,7 +4576,8 @@ open_questions: 0
         "listing-info": {
           "display": "flex",
           "flex-direction": "column",
-          "gap": "calc(var(--spacing) * 4)"
+          "gap": "calc(var(--spacing) * 4)",
+          "max-width": "55%"
         },
         "bedrooms-title": {
           "display": "flex",
@@ -4529,7 +4594,8 @@ open_questions: 0
         "booking": {
           "position": "sticky",
           "top": "calc(var(--spacing) * 2)",
-          "align-self": "start"
+          "align-self": "start",
+          "max-width": "35%"
         },
         "inspiration-title": {
           "display": "flex",
