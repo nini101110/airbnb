@@ -1,7 +1,7 @@
 ---
 kind: page
 site: AirbnbClone
-revision: 17
+revision: 22
 status: approved
 source_ref: my-docs/specs/plan.md; my-website/figma/Home.png; my-website/figma/ListingDetail.png
 facts_complete: true
@@ -101,8 +101,13 @@ open_questions: 0
           ]
         },
         {
-          "id": "hero",
+          "id": "hero-title-section",
           "items": [
+            {
+              "image": "start-your-trip-with-airbnb",
+              "alt": "Start Your Trip with Airbnb",
+              "id": "hero-bg"
+            },
             {
               "id": "hero-title",
               "component": "Text",
@@ -116,7 +121,42 @@ open_questions: 0
               "states": [
                 "default"
               ]
+            }
+          ]
+        },
+        {
+          "id": "service-icons",
+          "items": [
+            {
+              "id": "icon-all",
+              "image": "typeall",
+              "alt": "All"
             },
+            {
+              "id": "icon-homes",
+              "image": "typehomes",
+              "alt": "Homes"
+            },
+            {
+              "id": "icon-hotels",
+              "image": "typehotels",
+              "alt": "Hotels"
+            },
+            {
+              "id": "icon-experiences",
+              "image": "typeexperiences",
+              "alt": "Experiences"
+            },
+            {
+              "id": "icon-services",
+              "image": "typeservices",
+              "alt": "Services"
+            }
+          ]
+        },
+        {
+          "id": "hero",
+          "items": [
             {
               "id": "service-tabs",
               "component": "Tabs",
@@ -2671,8 +2711,8 @@ open_questions: 0
           "display": "flex",
           "flex-direction": "column",
           "align-items": "center",
-          "gap": "calc(var(--spacing) * 6)",
-          "padding-block": "calc(var(--spacing) * 6)"
+          "gap": "calc(var(--spacing) * 3)",
+          "padding-block": "calc(var(--spacing) * 4)"
         },
         "reservations-title": {
           "display": "flex",
@@ -2720,6 +2760,25 @@ open_questions: 0
           "gap": "calc(var(--spacing) * 8)",
           "padding-block": "calc(var(--spacing) * 8)",
           "margin-block": "calc(var(--spacing) * 8) 0"
+        },
+        "hero-bg": {
+          "grid-column": "1 / -1",
+          "display": "block",
+          "width": "100%"
+        },
+        "hero-title-section": {
+          "display": "flex",
+          "flex-direction": "column",
+          "align-items": "center",
+          "gap": "calc(var(--spacing) * 3)",
+          "padding-block": "calc(var(--spacing) * 4)"
+        },
+        "service-icons": {
+          "display": "flex",
+          "flex-direction": "row",
+          "align-items": "center",
+          "justify-content": "center",
+          "gap": "calc(var(--spacing) * 6)"
         }
       },
       "media": []
