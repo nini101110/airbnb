@@ -1,7 +1,7 @@
 ---
 kind: page
 site: AirbnbClone
-revision: 22
+revision: 25
 status: approved
 source_ref: my-docs/specs/plan.md; my-website/figma/Home.png; my-website/figma/ListingDetail.png
 facts_complete: true
@@ -29,7 +29,7 @@ open_questions: 0
     },
     "Card": {
       "codeHash": "26889cc079c46c98581df6846a1142316efcd8ef5e44e55a6d4fd6aa732c3ec8",
-      "cssHash": "2d8b7b3ad1f598b284e4b7a09041dcf11c0595a5741853babc3788fd46d37099",
+      "cssHash": "f0cefd22ab789633477c0c9c98b69401e031e48b0df8076c7b950b34acc83683",
       "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de",
       "tokensHash": "71e6c1affa77015288e4d66e76cf9bb5535b8255d55132f384cfafc7ef841c6b"
     },
@@ -70,8 +70,8 @@ open_questions: 0
       "tokensHash": "71e6c1affa77015288e4d66e76cf9bb5535b8255d55132f384cfafc7ef841c6b"
     },
     "Text": {
-      "codeHash": "6a4988876058e71f062874b336212e9d0be9833fcec2949a77409f5818013fd7",
-      "cssHash": "3324044cee78fc329d9cb2df9e9a6eeb153eef8c25f168a79ff797f875a43b5d",
+      "codeHash": "2a88506cde27f72b11058e5c594ec5b05dc1068136ab2dd2059bc40fb6b15e6b",
+      "cssHash": "ed92a717c15c7952dc0fb8aa226ca671455e0d433d621363d6dbb88095a435ee",
       "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de",
       "tokensHash": "71e6c1affa77015288e4d66e76cf9bb5535b8255d55132f384cfafc7ef841c6b"
     }
@@ -113,7 +113,8 @@ open_questions: 0
               "component": "Text",
               "props": {
                 "as": "h1",
-                "variant": "title"
+                "variant": "title",
+                "tone": "inverted"
               },
               "children": [
                 "Start Your Trip with Airbnb"
@@ -245,7 +246,7 @@ open_questions: 0
               "id": "reservation-card-1",
               "component": "Card",
               "props": {
-                "variant": "default",
+                "variant": "horizontal",
                 "favorite": true
               },
               "children": [
@@ -285,7 +286,7 @@ open_questions: 0
               "id": "reservation-card-2",
               "component": "Card",
               "props": {
-                "variant": "default",
+                "variant": "horizontal",
                 "favorite": true
               },
               "children": [
@@ -325,7 +326,7 @@ open_questions: 0
               "id": "reservation-card-3",
               "component": "Card",
               "props": {
-                "variant": "default",
+                "variant": "horizontal",
                 "favorite": true
               },
               "children": [
@@ -365,7 +366,7 @@ open_questions: 0
               "id": "reservation-card-4",
               "component": "Card",
               "props": {
-                "variant": "default",
+                "variant": "horizontal",
                 "favorite": true
               },
               "children": [
@@ -2728,9 +2729,10 @@ open_questions: 0
         },
         "stay-title": {
           "display": "flex",
-          "flex-direction": "column",
+          "flex-direction": "row",
           "gap": "calc(var(--spacing) * 4)",
-          "padding-block": "calc(var(--spacing) * 8)"
+          "padding-block": "calc(var(--spacing) * 8)",
+          "align-items": "center"
         },
         "stay-cards": {
           "display": "grid",
@@ -2762,16 +2764,22 @@ open_questions: 0
           "margin-block": "calc(var(--spacing) * 8) 0"
         },
         "hero-bg": {
-          "grid-column": "1 / -1",
-          "display": "block",
-          "width": "100%"
+          "position": "absolute",
+          "inset": "0",
+          "width": "100%",
+          "height": "100%",
+          "object-fit": "cover",
+          "z-index": "-1"
         },
         "hero-title-section": {
+          "position": "relative",
+          "min-height": "calc(var(--spacing) * 100)",
           "display": "flex",
           "flex-direction": "column",
           "align-items": "center",
-          "gap": "calc(var(--spacing) * 3)",
-          "padding-block": "calc(var(--spacing) * 4)"
+          "justify-content": "center",
+          "overflow": "hidden",
+          "padding-block": "calc(var(--spacing) * 8)"
         },
         "service-icons": {
           "display": "flex",

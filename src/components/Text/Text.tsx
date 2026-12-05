@@ -4,7 +4,7 @@ import "./Text.css";
 
 export type TextAs = "span" | "p" | "h1" | "h2" | "h3" | "h4" | "h5" | "h6";
 export type TextVariant = "body" | "body-sm" | "title";
-export type TextTone = "default" | "secondary";
+export type TextTone = "default" | "secondary" | "inverted";
 
 export interface TextProps {
   /** The text to show. Give headings meaningful text. */

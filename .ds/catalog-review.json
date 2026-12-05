@@ -513,6 +513,16 @@
             "default",
             "focus"
           ]
+        },
+        {
+          "props": {
+            "favorite": true,
+            "variant": "horizontal"
+          },
+          "states": [
+            "default",
+            "focus"
+          ]
         }
       ],
       "evidenceId": "Storybook: StandardListing, SuperhostListing, CompactWithClose, MinimalRoom, BookingCard, PriceDetails, Matrix, Matrix, Matrix, Matrix; appearance:true, keyboard:true; ",
@@ -617,7 +627,111 @@
       "behavior": {
         "decision": "approved",
         "codeHash": "26889cc079c46c98581df6846a1142316efcd8ef5e44e55a6d4fd6aa732c3ec8",
-        "cssHash": "2d8b7b3ad1f598b284e4b7a09041dcf11c0595a5741853babc3788fd46d37099",
+        "cssHash": "f0cefd22ab789633477c0c9c98b69401e031e48b0df8076c7b950b34acc83683",
+        "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de"
+      },
+      "visual": {
+        "decision": "approved",
+        "tokensHash": "71e6c1affa77015288e4d66e76cf9bb5535b8255d55132f384cfafc7ef841c6b"
+      }
+    },
+    "Text": {
+      "reviewVersion": 2,
+      "reviewer": "Student",
+      "source": {
+        "kind": "spec",
+        "ref": "docs/plans/pages/AirbnbClone.md"
+      },
+      "scope": [
+        {
+          "props": {
+            "as": "h1",
+            "variant": "title",
+            "tone": "default"
+          },
+          "states": [
+            "default"
+          ]
+        },
+        {
+          "props": {
+            "as": "h1",
+            "variant": "title",
+            "tone": "inverted"
+          },
+          "states": [
+            "default"
+          ]
+        },
+        {
+          "props": {
+            "as": "h2",
+            "variant": "title",
+            "tone": "default"
+          },
+          "states": [
+            "default"
+          ]
+        },
+        {
+          "props": {
+            "as": "span",
+            "variant": "body",
+            "tone": "default"
+          },
+          "states": [
+            "default"
+          ]
+        },
+        {
+          "props": {
+            "as": "span",
+            "variant": "body-sm",
+            "tone": "default"
+          },
+          "states": [
+            "default"
+          ]
+        },
+        {
+          "props": {
+            "as": "span",
+            "variant": "body-sm",
+            "tone": "secondary"
+          },
+          "states": [
+            "default"
+          ]
+        },
+        {
+          "props": {
+            "as": "span",
+            "variant": "title",
+            "tone": "default"
+          },
+          "states": [
+            "default"
+          ]
+        }
+      ],
+      "evidenceId": "Hero overlay with inverted title",
+      "reviewedAt": "2026-12-05T14:12:01.984Z",
+      "note": "Reviewed all Text combinations used in plan, including new inverted tone",
+      "checklist": [
+        {
+          "id": "appearance",
+          "passed": true
+        },
+        {
+          "id": "keyboard",
+          "passed": true
+        }
+      ],
+      "examples": [],
+      "behavior": {
+        "decision": "approved",
+        "codeHash": "2a88506cde27f72b11058e5c594ec5b05dc1068136ab2dd2059bc40fb6b15e6b",
+        "cssHash": "ed92a717c15c7952dc0fb8aa226ca671455e0d433d621363d6dbb88095a435ee",
         "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de"
       },
       "visual": {

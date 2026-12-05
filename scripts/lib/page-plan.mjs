@@ -150,7 +150,7 @@ export function pagePendingReason(root, name) {
   try { findPagePlan(root, name); return null; } catch (error) { return error.message; }
 }
 
-const layoutProperties = new Set(["display", "grid-template-columns", "grid-template-rows", "grid-auto-flow", "grid-column", "grid-row", "flex-direction", "flex-wrap", "flex", "flex-grow", "flex-shrink", "align-items", "align-content", "align-self", "justify-content", "justify-items", "gap", "row-gap", "column-gap", "padding", "padding-inline", "padding-block", "margin", "margin-inline", "margin-block", "width", "min-width", "max-width", "height", "min-height", "max-height", "overflow", "position", "inset", "top", "right", "bottom", "left", "order"]);
+const layoutProperties = new Set(["display", "grid-template-columns", "grid-template-rows", "grid-auto-flow", "grid-column", "grid-row", "flex-direction", "z-index", "object-fit", "flex-wrap", "flex", "flex-grow", "flex-shrink", "align-items", "align-content", "align-self", "justify-content", "justify-items", "gap", "row-gap", "column-gap", "padding", "padding-inline", "padding-block", "margin", "margin-inline", "margin-block", "width", "min-width", "max-width", "height", "min-height", "max-height", "overflow", "position", "inset", "top", "right", "bottom", "left", "order"]);
 export function pageCss(root, page) {
   const tokens = new Set([...readFileSync(join(root, "src/tokens/tokens.css"), "utf8").matchAll(/(--[\w-]+)\s*:/g)].map((m) => m[1]));
   const render = (layout) => Object.entries(layout).map(([section, declarations]) => {
