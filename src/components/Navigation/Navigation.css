@@ -211,6 +211,14 @@
   height: auto;
   justify-content: center;
   padding: calc(var(--spacing) * 4);
+  background: transparent;
+  border-bottom: none;
+  width: 100%;
+}
+
+.ds-navigation--detailed .ds-navigation__search {
+  max-width: 860px;
+  width: 100%;
 }
 
 .ds-navigation--detailed .ds-navigation__search {

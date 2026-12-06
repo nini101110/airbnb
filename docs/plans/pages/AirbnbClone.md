@@ -17,7 +17,7 @@ open_questions: 0
   "catalog": {
     "Navigation": {
       "codeHash": "95921e6abd1e083bd590ed2e81116d98dd26b18869fb0f75eca0ccc68d0ea34a",
-      "cssHash": "69f7c5a51e22de9b0b44c58d85122820f6f280616035e2d764f9d71fee95d2a9",
+      "cssHash": "70767ca2995d7bfe95bbc11f4f4b9af770c282089abae3396fbc93f79ade3cfa",
       "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de",
       "tokensHash": "71e6c1affa77015288e4d66e76cf9bb5535b8255d55132f384cfafc7ef841c6b"
     },
