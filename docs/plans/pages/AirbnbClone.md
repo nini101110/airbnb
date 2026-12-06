@@ -1,7 +1,7 @@
 ---
 kind: page
 site: AirbnbClone
-revision: 32
+revision: 33
 status: approved
 source_ref: my-docs/specs/plan.md; my-website/figma/Home.png; my-website/figma/ListingDetail.png
 facts_complete: true
@@ -398,10 +398,10 @@ open_questions: 0
             },
             {
               "id": "stay-chips",
-              "component": "Tag",
+              "component": "Button",
               "props": {
-                "tone": "neutral",
-                "size": "md"
+                "variant": "secondary",
+                "size": "s"
               },
               "children": [
                 "Hotels"
@@ -418,10 +418,10 @@ open_questions: 0
             },
             {
               "id": "stay-chip-motel",
-              "component": "Tag",
+              "component": "Button",
               "props": {
-                "tone": "neutral",
-                "size": "md"
+                "variant": "secondary",
+                "size": "s"
               },
               "children": [
                 "Motel"
@@ -438,10 +438,10 @@ open_questions: 0
             },
             {
               "id": "stay-chip-guesthouse",
-              "component": "Tag",
+              "component": "Button",
               "props": {
-                "tone": "neutral",
-                "size": "md"
+                "variant": "secondary",
+                "size": "s"
               },
               "children": [
                 "Guesthouse"
@@ -458,10 +458,10 @@ open_questions: 0
             },
             {
               "id": "stay-chip-resort",
-              "component": "Tag",
+              "component": "Button",
               "props": {
-                "tone": "neutral",
-                "size": "md"
+                "variant": "secondary",
+                "size": "s"
               },
               "children": [
                 "Resort"
