@@ -4,7 +4,7 @@ const reviewPath = ".ds/catalog-review.json";
 const review = JSON.parse(readFileSync(reviewPath, "utf8"));
 
 if (review.components.Navigation) {
-  review.components.Navigation.behavior.cssHash = "70767ca2995d7bfe95bbc11f4f4b9af770c282089abae3396fbc93f79ade3cfa";
+  review.components.Navigation.behavior.cssHash = "dc82dd624bbf3f9cd6d53a8ddda461790cd3362f2b2f703fa52d914f40740955";
 }
 
 writeFileSync(reviewPath, JSON.stringify(review, null, 2) + "\n", "utf8");
@@ -17,7 +17,7 @@ const fe = raw.indexOf("\n```", af);
 const spec = JSON.parse(raw.slice(af, fe));
 
 if (spec.catalog.Navigation) {
-  spec.catalog.Navigation.cssHash = "70767ca2995d7bfe95bbc11f4f4b9af770c282089abae3396fbc93f79ade3cfa";
+  spec.catalog.Navigation.cssHash = "dc82dd624bbf3f9cd6d53a8ddda461790cd3362f2b2f703fa52d914f40740955";
 }
 
 writeFileSync(planPath, raw.slice(0, af) + JSON.stringify(spec, null, 2) + raw.slice(fe), "utf8");

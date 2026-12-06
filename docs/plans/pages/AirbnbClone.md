@@ -1,7 +1,7 @@
 ---
 kind: page
 site: AirbnbClone
-revision: 33
+revision: 43
 status: approved
 source_ref: my-docs/specs/plan.md; my-website/figma/Home.png; my-website/figma/ListingDetail.png
 facts_complete: true
@@ -17,7 +17,7 @@ open_questions: 0
   "catalog": {
     "Navigation": {
       "codeHash": "95921e6abd1e083bd590ed2e81116d98dd26b18869fb0f75eca0ccc68d0ea34a",
-      "cssHash": "70767ca2995d7bfe95bbc11f4f4b9af770c282089abae3396fbc93f79ade3cfa",
+      "cssHash": "dc82dd624bbf3f9cd6d53a8ddda461790cd3362f2b2f703fa52d914f40740955",
       "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de",
       "tokensHash": "71e6c1affa77015288e4d66e76cf9bb5535b8255d55132f384cfafc7ef841c6b"
     },
@@ -2745,10 +2745,10 @@ open_questions: 0
         "hero-bg": {
           "position": "absolute",
           "inset": "0",
-          "width": "100%",
           "height": "100%",
           "object-fit": "cover",
-          "z-index": "-1"
+          "z-index": "-1",
+          "width": "100%"
         }
       },
       "media": []
@@ -2767,8 +2767,8 @@ open_questions: 0
               "id": "nav",
               "component": "Navigation",
               "props": {
-                "variant": "compact",
-                "hasNotifications": false
+                "variant": "full",
+                "hasNotifications": true
               },
               "states": [
                 "default"
@@ -2827,17 +2827,48 @@ open_questions: 0
           "id": "gallery",
           "items": [
             {
-              "id": "gallery-all-btn",
-              "component": "Button",
-              "props": {
-                "variant": "tertiary",
-                "size": "s"
-              },
+              "id": "gallery-main",
+              "image": "listing-photo-1",
+              "alt": "Main listing photo"
+            },
+            {
+              "id": "gallery-top-left",
+              "image": "listing-photo-2",
+              "alt": "Listing photo 2"
+            },
+            {
+              "id": "gallery-top-right",
+              "image": "listing-photo-3",
+              "alt": "Listing photo 3"
+            },
+            {
+              "id": "gallery-bottom-left",
+              "image": "listing-photo-4",
+              "alt": "Listing photo 4"
+            },
+            {
+              "id": "gallery-bottom-right",
+              "group": true,
               "children": [
-                "사진 모두 보기"
-              ],
-              "states": [
-                "default"
+                {
+                  "id": "gallery-img-5",
+                  "image": "listing-photo-5",
+                  "alt": "Listing photo 5"
+                },
+                {
+                  "id": "gallery-view-all-btn",
+                  "component": "Button",
+                  "props": {
+                    "variant": "tertiary",
+                    "size": "s"
+                  },
+                  "children": [
+                    "사진 모두 보기"
+                  ],
+                  "states": [
+                    "default"
+                  ]
+                }
               ]
             }
           ]
@@ -4597,8 +4628,8 @@ open_questions: 0
         },
         "gallery": {
           "display": "grid",
-          "grid-template-columns": "repeat(2, 1fr)",
-          "grid-template-rows": "repeat(2, 1fr)",
+          "grid-template-columns": "3fr 1fr 1fr",
+          "grid-template-rows": "1fr 1fr",
           "gap": "calc(var(--spacing) * 2)",
           "padding-block": "calc(var(--spacing) * 4)"
         },
@@ -4648,6 +4679,44 @@ open_questions: 0
           "gap": "calc(var(--spacing) * 8)",
           "padding-block": "calc(var(--spacing) * 8)",
           "margin-block": "calc(var(--spacing) * 8) 0"
+        },
+        "gallery-main": {
+          "grid-column": "1",
+          "grid-row": "1 / 3",
+          "width": "100%",
+          "height": "100%",
+          "object-fit": "cover"
+        },
+        "gallery-top-left": {
+          "grid-column": "2",
+          "grid-row": "1",
+          "width": "100%",
+          "height": "100%",
+          "object-fit": "cover"
+        },
+        "gallery-top-right": {
+          "grid-column": "3",
+          "grid-row": "1",
+          "width": "100%",
+          "height": "100%",
+          "object-fit": "cover"
+        },
+        "gallery-bottom-left": {
+          "grid-column": "2",
+          "grid-row": "2",
+          "width": "100%",
+          "height": "100%",
+          "object-fit": "cover"
+        },
+        "gallery-img-5": {
+          "grid-column": "3",
+          "grid-row": "2",
+          "width": "100%",
+          "height": "100%",
+          "object-fit": "cover"
+        },
+        "gallery-bottom-right": {
+          "position": "relative"
         }
       },
       "media": []

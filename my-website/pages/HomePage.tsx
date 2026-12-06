@@ -1,4 +1,4 @@
-// ds-page-plan: docs/plans/pages/AirbnbClone.md c115721394c86b573986d402dc6b8b51919c0bda551b5876dff4e4ae2aeb8aa4
+// ds-page-plan: docs/plans/pages/AirbnbClone.md fb0e6b6b7de0ebc17bf16cef656f6bbf2661f90dacb09ac1ef9b5aa5c26a63f5
 import { Button } from "@/components/Button";
 import { Card } from "@/components/Card";
 import { Navigation } from "@/components/Navigation";
