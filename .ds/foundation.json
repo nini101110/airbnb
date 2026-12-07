@@ -13,11 +13,11 @@
   ],
   "counts": {
     "primitive": 20,
-    "layout": 87,
+    "layout": 89,
     "semantic": 19
   },
   "bySource": {
-    "declared": 88,
+    "declared": 90,
     "synthesized": 19,
     "human": 19
   },
@@ -343,7 +343,7 @@
   "missingRoles": [],
   "figma": {
     "fileKey": "Gk7qj7N2Z6udi4cayuraA0",
-    "importedAt": "2026-12-02T16:56:16.079Z",
+    "importedAt": "2026-12-07T08:48:36.152Z",
     "variables": [
       {
         "figma": "Shade 01",
@@ -922,6 +922,36 @@
       "name": "thin",
       "cssVar": "--border-width-thin",
       "value": "1px",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "기존/가져온 비색상 layout 값",
+        "en": "Existing or imported non-color layout value"
+      }
+    },
+    {
+      "layer": "layout",
+      "category": "SHADOW",
+      "name": "elevation-03",
+      "cssVar": "--shadow-elevation-03",
+      "value": "0px 6px 16px 0px #0000001F",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "기존/가져온 비색상 layout 값",
+        "en": "Existing or imported non-color layout value"
+      }
+    },
+    {
+      "layer": "layout",
+      "category": "GRADIENT",
+      "name": "card-1",
+      "cssVar": "--gradient-card-1",
+      "value": "url(\"data:image/svg+xml;utf8,<svg viewBox='0 0 325 51' xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none'><rect x='0' y='0' height='100%' width='100%' fill='url(%23grad)' opacity='1'/><defs><radialGradient id='grad' gradientUnits='userSpaceOnUse' cx='0' cy='0' r='10' gradientTransform='matrix(33.785 -5.5463e-7 0.0000035344 72.091 -12.853 51)'><stop stop-color='rgba(211,55,83,1)' offset='0'/><stop stop-color='rgba(209,54,96,1)' offset='0.52835'/><stop stop-color='rgba(199,45,101,1)' offset='1'/></radialGradient></defs></svg>\")",
       "hex": null,
       "ref": null,
       "source": "declared",

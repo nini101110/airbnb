@@ -1,7 +1,7 @@
 ---
 kind: page
 site: AirbnbClone
-revision: 43
+revision: 45
 status: approved
 source_ref: my-docs/specs/plan.md; my-website/figma/Home.png; my-website/figma/ListingDetail.png
 facts_complete: true
@@ -2924,6 +2924,19 @@ open_questions: 0
                   ]
                 },
                 {
+                  "id": "gf-subtitle",
+                  "component": "Text",
+                  "props": {
+                    "variant": "body"
+                  },
+                  "children": [
+                    "One of the most loved homes on Airbnb, according to guests"
+                  ],
+                  "states": [
+                    "default"
+                  ]
+                },
+                {
                   "id": "gf-rating",
                   "component": "Text",
                   "props": {
@@ -2955,6 +2968,20 @@ open_questions: 0
               ]
             },
             {
+              "id": "highlight-1-sub",
+              "component": "Text",
+              "props": {
+                "variant": "body-sm",
+                "tone": "secondary"
+              },
+              "children": [
+                "This home is highly ranked based on ratings, reviews and reliability."
+              ],
+              "states": [
+                "default"
+              ]
+            },
+            {
               "id": "highlight-2",
               "component": "Text",
               "props": {
@@ -2962,6 +2989,20 @@ open_questions: 0
               },
               "children": [
                 "Near Anmok Beach"
+              ],
+              "states": [
+                "default"
+              ]
+            },
+            {
+              "id": "highlight-2-sub",
+              "component": "Text",
+              "props": {
+                "variant": "body-sm",
+                "tone": "secondary"
+              },
+              "children": [
+                "A 10-minute drive to the beach."
               ],
               "states": [
                 "default"
@@ -2981,6 +3022,20 @@ open_questions: 0
               ]
             },
             {
+              "id": "highlight-3-sub",
+              "component": "Text",
+              "props": {
+                "variant": "body-sm",
+                "tone": "secondary"
+              },
+              "children": [
+                "A kitchen with a fridge, stove and microwave for your meals."
+              ],
+              "states": [
+                "default"
+              ]
+            },
+            {
               "id": "highlight-4",
               "component": "Text",
               "props": {
@@ -2988,6 +3043,20 @@ open_questions: 0
               },
               "children": [
                 "Guests praise the cleanliness"
+              ],
+              "states": [
+                "default"
+              ]
+            },
+            {
+              "id": "highlight-4-sub",
+              "component": "Text",
+              "props": {
+                "variant": "body-sm",
+                "tone": "secondary"
+              },
+              "children": [
+                "Recent guests said this home was sparkling clean."
               ],
               "states": [
                 "default"
@@ -3034,6 +3103,20 @@ open_questions: 0
               ]
             },
             {
+              "id": "translation-notice",
+              "component": "Text",
+              "props": {
+                "variant": "body-sm",
+                "tone": "secondary"
+              },
+              "children": [
+                "Some info has been automatically translated."
+              ],
+              "states": [
+                "default"
+              ]
+            },
+            {
               "id": "show-original-btn",
               "component": "Button",
               "props": {
@@ -3054,7 +3137,7 @@ open_questions: 0
                 "variant": "body"
               },
               "children": [
-                "Welcome to our cozy guesthouse in Gangneung! This entire home is perfect for families or groups looking for a comfortable stay near the beach."
+                "Inbyulgram | @stay_2572 Welcome to our cozy guesthouse in Gangneung! This entire home is perfect for families or groups looking for a comfortable stay near the beach."
               ],
               "states": [
                 "default"
@@ -3100,12 +3183,13 @@ open_questions: 0
           "items": [
             {
               "id": "bedroom-1",
-              "component": "Card",
-              "props": {
-                "variant": "default",
-                "favorite": false
-              },
+              "group": true,
               "children": [
+                {
+                  "id": "bedroom-1-image",
+                  "image": "bedroom-1",
+                  "alt": "Bedroom 1"
+                },
                 {
                   "id": "bedroom-1-title",
                   "component": "Text",
@@ -3132,19 +3216,17 @@ open_questions: 0
                     "default"
                   ]
                 }
-              ],
-              "states": [
-                "default"
               ]
             },
             {
               "id": "bedroom-2",
-              "component": "Card",
-              "props": {
-                "variant": "default",
-                "favorite": false
-              },
+              "group": true,
               "children": [
+                {
+                  "id": "bedroom-2-image",
+                  "image": "bedroom-2",
+                  "alt": "Bedroom 2"
+                },
                 {
                   "id": "bedroom-2-title",
                   "component": "Text",
@@ -3171,9 +3253,6 @@ open_questions: 0
                     "default"
                   ]
                 }
-              ],
-              "states": [
-                "default"
               ]
             }
           ]
@@ -4616,64 +4695,80 @@ open_questions: 0
         "root": {
           "margin-inline": "auto",
           "overflow": "hidden",
-          "max-width": "90%"
+          "display": "grid",
+          "grid-template-columns": "1.6fr 1fr",
+          "gap": "calc(var(--spacing) * 6)",
+          "max-width": "90%",
+          "padding-inline": "calc(var(--spacing) * 4)"
+        },
+        "header": {
+          "grid-column": "1 / 3"
         },
         "title-actions": {
+          "grid-column": "1 / 3",
           "display": "flex",
           "align-items": "center",
           "justify-content": "space-between",
-          "padding-block": "calc(var(--spacing) * 4)",
-          "max-width": "60%",
-          "margin-inline": "0"
-        },
-        "gallery": {
-          "display": "grid",
-          "grid-template-columns": "3fr 1fr 1fr",
-          "grid-template-rows": "1fr 1fr",
-          "gap": "calc(var(--spacing) * 2)",
           "padding-block": "calc(var(--spacing) * 4)"
         },
+        "gallery": {
+          "grid-column": "1 / 3",
+          "display": "grid",
+          "grid-template-columns": "2fr 1fr 1fr",
+          "grid-template-rows": "1fr 1fr",
+          "gap": "calc(var(--spacing) * 2)",
+          "padding-block": "calc(var(--spacing) * 4)",
+          "max-width": "calc(var(--spacing) * 320)",
+          "margin-inline": "auto"
+        },
         "listing-info": {
+          "grid-column": "1",
           "display": "flex",
           "flex-direction": "column",
-          "gap": "calc(var(--spacing) * 4)",
-          "max-width": "55%"
+          "gap": "calc(var(--spacing) * 4)"
         },
         "bedrooms-title": {
+          "grid-column": "1",
           "display": "flex",
           "flex-direction": "column",
           "padding-block": "calc(var(--spacing) * 6)"
         },
         "bedrooms": {
+          "grid-column": "1",
           "display": "grid",
           "grid-template-columns": "repeat(2, 1fr)",
-          "grid-auto-flow": "column",
-          "gap": "calc(var(--spacing) * 4)",
+          "gap": "calc(var(--spacing) * 2)",
           "padding-block": "calc(var(--spacing) * 6)"
         },
         "booking": {
+          "grid-column": "2",
+          "grid-row": "4 / 7",
           "position": "sticky",
           "top": "calc(var(--spacing) * 2)",
           "align-self": "start",
-          "max-width": "35%"
+          "width": "calc(var(--spacing) * 88)"
         },
         "inspiration-title": {
+          "grid-column": "1 / 3",
           "display": "flex",
           "flex-direction": "column",
           "gap": "calc(var(--spacing) * 4)",
           "padding-block": "calc(var(--spacing) * 8)"
         },
         "inspiration-cards": {
+          "grid-column": "1 / 3",
           "display": "grid",
           "grid-template-columns": "repeat(6, 1fr)",
           "gap": "calc(var(--spacing) * 4)"
         },
         "inspiration-action": {
+          "grid-column": "1 / 3",
           "display": "flex",
           "justify-content": "center",
           "padding-block": "calc(var(--spacing) * 8)"
         },
         "footer": {
+          "grid-column": "1 / 3",
           "display": "grid",
           "grid-template-columns": "repeat(3, 1fr)",
           "gap": "calc(var(--spacing) * 8)",

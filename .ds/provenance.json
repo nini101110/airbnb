@@ -1,7 +1,7 @@
 {
   "level": "L2a",
-  "sourceHash": "2735d4a11c7e3131",
-  "generatedAt": "2026-12-02T16:56:16.219Z",
+  "sourceHash": "9919cfe2f41f9ae7",
+  "generatedAt": "2026-12-07T08:48:36.283Z",
   "ownership": {
     "tokenValue": "figma",
     "tokenName": "figma",
@@ -343,6 +343,16 @@
       "reason": "기존/가져온 비색상 layout 값"
     },
     "BORDER_WIDTH:thin": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SHADOW:elevation-03": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "GRADIENT:card-1": {
       "source": "declared",
       "confidence": 1,
       "reason": "기존/가져온 비색상 layout 값"
