@@ -23,4 +23,4 @@
 
 .ds-text--default { color: var(--color-text); }
 .ds-text--secondary { color: var(--color-text-secondary); }
-.ds-text--inverted { color: #ffffff; }
+.ds-text--inverted { color: var(--color-bg); }

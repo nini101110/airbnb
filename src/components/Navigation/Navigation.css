@@ -110,7 +110,7 @@
   background: var(--color-bg);
   border: 1px solid var(--color-border);
   border-radius: var(--radius-full);
-  box-shadow: 0 calc(var(--spacing) * 0.5) calc(var(--spacing) * 2) rgba(0,0,0,0.08);
+  box-shadow: var(--shadow-sm);
   overflow: hidden;
   white-space: nowrap;
   flex-shrink: 0;

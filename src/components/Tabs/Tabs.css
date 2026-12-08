@@ -111,7 +111,7 @@
   padding: 0;
   border: 2px solid transparent;
   border-radius: var(--radius-lg);
-  color: #ffffff;
+  color: var(--color-bg);
   background: transparent;
 }
 
@@ -133,12 +133,12 @@
 }
 
 .ds-tabs--tile .ds-tabs__tab:hover:not(:disabled) .ds-tabs__tile-icon {
-  background: #FCEDED;
+  background: var(--color-accent-subtle);
 }
 
 .ds-tabs--tile .ds-tabs__tab[aria-selected="true"] .ds-tabs__tile-icon {
-  border-color: #C72D65;
-  background: rgba(241, 164, 164, 0.2);
+  border-color: var(--color-accent);
+  background: var(--color-accent-subtle);
 }
 
 .ds-tabs--tile .ds-tabs__tile-label {
