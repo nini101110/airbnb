@@ -1,9 +1,9 @@
-<!-- @ds-generated 4f240f7436375d22 — `pnpm ds:gen` 이 만든 파일입니다.
+<!-- @ds-generated a95bb5d55307f607 — `pnpm ds:gen` 이 만든 파일입니다.
    Made from the real public exports, starter baseline and student review versions
    직접 고치면 다음 생성 때 충돌로 보고되고 덮어쓰지 않습니다. -->
 # Parts catalog
 
-Schema: 1; Inventory: 8e5fd025eced5c9a101e97cca69c63d70873cbb1faefa62bf74411bfa870dcd9; Tokens: 71e6c1affa77015288e4d66e76cf9bb5535b8255d55132f384cfafc7ef841c6b
+Schema: 1; Inventory: 474f1a5da193ac8d18e0b4b80344b76ea0a2fcb1ccd18440795aeb006d1c6696; Tokens: 4209099d285a303a9de91afb937f97f58065806dee9e0cf8ec8c1ef2f26dbaa2
 
 Look up parts: pnpm ds:catalog [part names...]. The command only reads the current code, starter baseline and student review records and works out the latest state.
 An unchanged starter part can use its full public API and shipped states. A changed part is blocked until the student checks it with pnpm ds:review <Name>; that approval is valid only for the recorded props/states. If only token values change after a student review, behavior approval still counts and visuals become needs_review. Do not use failed, unreadable or stale parts.
@@ -47,7 +47,7 @@ Notes written in the code (not proof of review):
 
 Review scope: `full public API and shipped states`
 Review evidence: `{"source":{"kind":"starter","ref":"scripts/starter-catalog-baseline.json"}}`
-Versions: `{"codeHash":"28e0f1fad8b614f12934b4fe481fc3213efadd00806c3769381463a77e199d0f","cssHash":"e5c96b95941b5e9e61d46e150e41eee69f01a24df4c0791aa0512144ae875689","dependencyHash":"46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de","tokensHash":"71e6c1affa77015288e4d66e76cf9bb5535b8255d55132f384cfafc7ef841c6b"}`
+Versions: `{"codeHash":"28e0f1fad8b614f12934b4fe481fc3213efadd00806c3769381463a77e199d0f","cssHash":"e5c96b95941b5e9e61d46e150e41eee69f01a24df4c0791aa0512144ae875689","dependencyHash":"46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de","tokensHash":"4209099d285a303a9de91afb937f97f58065806dee9e0cf8ec8c1ef2f26dbaa2"}`
 Depends on: `pnpm-lock.yaml`
 
 ## Badge
@@ -72,7 +72,7 @@ export type BadgeTone = "neutral" | "info" | "success" | "warning" | "danger";
 
 Review scope: `full public API and shipped states`
 Review evidence: `{"source":{"kind":"starter","ref":"scripts/starter-catalog-baseline.json"}}`
-Versions: `{"codeHash":"bd4b1f60d93a1493a1e93452adce5d856eb57eb30a10759a5b7e71fc2bff6dd2","cssHash":"0a37288200cbb51f69f1b15709d6a9dd9c010208494a2c701c87f682786837e4","dependencyHash":"46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de","tokensHash":"71e6c1affa77015288e4d66e76cf9bb5535b8255d55132f384cfafc7ef841c6b"}`
+Versions: `{"codeHash":"bd4b1f60d93a1493a1e93452adce5d856eb57eb30a10759a5b7e71fc2bff6dd2","cssHash":"0a37288200cbb51f69f1b15709d6a9dd9c010208494a2c701c87f682786837e4","dependencyHash":"46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de","tokensHash":"4209099d285a303a9de91afb937f97f58065806dee9e0cf8ec8c1ef2f26dbaa2"}`
 Depends on: `pnpm-lock.yaml`
 
 ## Breadcrumb
@@ -108,7 +108,7 @@ Notes written in the code (not proof of review):
 
 Review scope: `full public API and shipped states`
 Review evidence: `{"source":{"kind":"starter","ref":"scripts/starter-catalog-baseline.json"}}`
-Versions: `{"codeHash":"baf7bb186c95d58e12abe25962c7906bc6a8679f721e4e337f33e8399c01f395","cssHash":"2b0963be8538847af24477ff79379f4b3b7f7a7874e58eb8d864ad806017b09d","dependencyHash":"dcda0b203f9ec5f15cd91deb26aba4eb696a7919d711208c24901dd43cf83894","tokensHash":"71e6c1affa77015288e4d66e76cf9bb5535b8255d55132f384cfafc7ef841c6b"}`
+Versions: `{"codeHash":"baf7bb186c95d58e12abe25962c7906bc6a8679f721e4e337f33e8399c01f395","cssHash":"2b0963be8538847af24477ff79379f4b3b7f7a7874e58eb8d864ad806017b09d","dependencyHash":"dcda0b203f9ec5f15cd91deb26aba4eb696a7919d711208c24901dd43cf83894","tokensHash":"4209099d285a303a9de91afb937f97f58065806dee9e0cf8ec8c1ef2f26dbaa2"}`
 Depends on: `pnpm-lock.yaml`, `src/lib/i18n.tsx`
 
 ## Button
@@ -117,8 +117,8 @@ Role: A button that runs the main action. Use only one Primary button per screen
 Import: `import { Button } from "@/components/Button"`
 Source: `src/components/Button/index.ts`
 Status: approved_scope; API: supported; Page use: reviewed scope only; Auto checks: not_run
-Reason: Can be used only within the reviewed scope
-Behavior/structure/API: approved_scope; Visual: approved_scope
+Reason: Can be used only within the reviewed scope; Token values changed: check the visuals again
+Behavior/structure/API: approved_scope; Visual: needs_review (check again)
 
 ### Public props (! = required, ? = optional)
 - `variant?: ButtonVariant`; default: `"primary"`; Figma: Type
@@ -137,7 +137,7 @@ export type ButtonVariant = "primary" | "secondary" | "tertiary";
 
 Review scope: `[{"props":{"variant":"primary","size":"m","loading":false,"type":"button"},"states":["default","hover","active","focus"]},{"props":{"variant":"secondary","size":"m","loading":false,"type":"button"},"states":["default","hover","active","focus"]},{"props":{"variant":"tertiary","size":"m","loading":false,"type":"button"},"states":["default","hover","active","focus"]},{"props":{"variant":"primary","size":"m","loading":true,"type":"button"},"states":["default","hover","active","focus"]},{"props":{"variant":"primary","size":"m","loading":false,"disabled":true,"type":"button"},"states":["default","disabled"]},{"props":{"variant":"primary","size":"l","loading":false,"type":"button"},"states":["default","hover","active","focus"]},{"props":{"variant":"primary","size":"s","loading":false,"type":"button"},"states":["default","hover","active","focus"]},{"props":{"variant":"secondary","size":"l","loading":false,"type":"button"},"states":["default","hover","active","focus"]},{"props":{"variant":"secondary","size":"s","loading":false,"type":"button"},"states":["default","hover","active","focus"]},{"props":{"variant":"tertiary","size":"l","loading":false,"type":"button"},"states":["default","hover","active","focus"]},{"props":{"variant":"tertiary","size":"s","loading":false,"type":"button"},"states":["default","hover","active","focus"]}]`
 Review evidence: `{"reviewer":"Hassan","evidenceId":"Storybook: Primary, Secondary, Tertiary, Loading, Disabled, Focus, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix; appearance:true, pointer:true, keyboard:true, disabled:true; ","reviewedAt":"2026-12-04T09:29:21.129Z","source":{"kind":"figma","ref":"https://www.figma.com/design/Gk7qj7N2Z6udi4cayuraA0/Hassan-Yin-Mei_Assignent2_Airbnb-UI-Kit?node-id=232-1522&m=dev"}}`
-Versions: `{"codeHash":"61d3e06aac6d62371e682e3356ffc9dac8c4c7dcef93b99d24981482fee11bb6","cssHash":"ace6379417612182afaba1d95c3113e25e300e105c4db131039ec08759ab9534","dependencyHash":"46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de","tokensHash":"71e6c1affa77015288e4d66e76cf9bb5535b8255d55132f384cfafc7ef841c6b"}`
+Versions: `{"codeHash":"61d3e06aac6d62371e682e3356ffc9dac8c4c7dcef93b99d24981482fee11bb6","cssHash":"ace6379417612182afaba1d95c3113e25e300e105c4db131039ec08759ab9534","dependencyHash":"46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de","tokensHash":"4209099d285a303a9de91afb937f97f58065806dee9e0cf8ec8c1ef2f26dbaa2"}`
 Depends on: `pnpm-lock.yaml`
 
 ## Card
@@ -175,8 +175,8 @@ export type CardVariant = "default" | "horizontal" | "booking";
 ````
 
 Review scope: `[{"props":{"favorite":true,"variant":"default"},"states":["default","focus"]},{"props":{"badge":"superhost","favorite":true,"variant":"default"},"states":["default","focus"]},{"props":{"badge":"close","favorite":true,"variant":"default"},"states":["default","focus"]},{"props":{"favorite":false,"variant":"default"},"states":["default","focus"]},{"props":{"favorite":false,"variant":"booking"},"states":["default","focus"]},{"props":{"favorite":false,"variant":"horizontal"},"states":["default","focus"]}]`
-Review evidence: `{"reviewer":"Hassan","evidenceId":"Storybook: StandardListing, SuperhostListing, CompactWithClose, MinimalRoom, BookingCard, PriceDetails, Matrix, Matrix, Matrix, Matrix; appearance:true, keyboard:true; ","reviewedAt":"2026-12-04T09:36:00.838Z","source":{"kind":"figma","ref":"https://www.figma.com/design/Gk7qj7N2Z6udi4cayuraA0/Hassan-Yin-Mei_Assignent2_Airbnb-UI-Kit?node-id=232-1780&m=dev"}}`
-Versions: `{"codeHash":"26889cc079c46c98581df6846a1142316efcd8ef5e44e55a6d4fd6aa732c3ec8","cssHash":"2d8b7b3ad1f598b284e4b7a09041dcf11c0595a5741853babc3788fd46d37099","dependencyHash":"46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de","tokensHash":"71e6c1affa77015288e4d66e76cf9bb5535b8255d55132f384cfafc7ef841c6b"}`
+Review evidence: `{"reviewer":"Hassan","evidenceId":"Storybook: StandardListing, SuperhostListing, CompactWithClose, MinimalRoom, BookingCard, PriceDetails, Matrix, Matrix, Matrix, Matrix; appearance:true, keyboard:true; ","reviewedAt":"2026-12-08T14:52:53.009Z","source":{"kind":"figma","ref":"https://www.figma.com/design/Gk7qj7N2Z6udi4cayuraA0/Hassan-Yin-Mei_Assignent2_Airbnb-UI-Kit?node-id=232-1780&m=dev"}}`
+Versions: `{"codeHash":"26889cc079c46c98581df6846a1142316efcd8ef5e44e55a6d4fd6aa732c3ec8","cssHash":"f0cefd22ab789633477c0c9c98b69401e031e48b0df8076c7b950b34acc83683","dependencyHash":"46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de","tokensHash":"4209099d285a303a9de91afb937f97f58065806dee9e0cf8ec8c1ef2f26dbaa2"}`
 Depends on: `pnpm-lock.yaml`
 
 ## Checkbox
@@ -205,7 +205,7 @@ Notes written in the code (not proof of review):
 
 Review scope: `full public API and shipped states`
 Review evidence: `{"source":{"kind":"starter","ref":"scripts/starter-catalog-baseline.json"}}`
-Versions: `{"codeHash":"cebad761ee6e1943f8a63d7c8fe173ff985d838487eca3dcbc709d4d0ff6cdf1","cssHash":"f7deaba28bc662bc3c36203e2aff3313b42890337b157d45803c66d69ddc2bf9","dependencyHash":"d28f3440f310183a819dc02ba031561c15cf17c21b06138662b5b7e16f187b0b","tokensHash":"71e6c1affa77015288e4d66e76cf9bb5535b8255d55132f384cfafc7ef841c6b"}`
+Versions: `{"codeHash":"cebad761ee6e1943f8a63d7c8fe173ff985d838487eca3dcbc709d4d0ff6cdf1","cssHash":"f7deaba28bc662bc3c36203e2aff3313b42890337b157d45803c66d69ddc2bf9","dependencyHash":"d28f3440f310183a819dc02ba031561c15cf17c21b06138662b5b7e16f187b0b","tokensHash":"4209099d285a303a9de91afb937f97f58065806dee9e0cf8ec8c1ef2f26dbaa2"}`
 Depends on: `pnpm-lock.yaml`, `src/lib/refs.ts`
 
 ## CodeSnippet
@@ -241,7 +241,7 @@ Notes written in the code (not proof of review):
 
 Review scope: `full public API and shipped states`
 Review evidence: `{"source":{"kind":"starter","ref":"scripts/starter-catalog-baseline.json"}}`
-Versions: `{"codeHash":"a188a92d0825333c840f18901b46b1ee49f111b911356eb21564cce68b8eef23","cssHash":"b047eeb58d7fd729b299cd09a2a3a4a233ee0c2b07488308c51d1c9555c38c70","dependencyHash":"dcda0b203f9ec5f15cd91deb26aba4eb696a7919d711208c24901dd43cf83894","tokensHash":"71e6c1affa77015288e4d66e76cf9bb5535b8255d55132f384cfafc7ef841c6b"}`
+Versions: `{"codeHash":"a188a92d0825333c840f18901b46b1ee49f111b911356eb21564cce68b8eef23","cssHash":"b047eeb58d7fd729b299cd09a2a3a4a233ee0c2b07488308c51d1c9555c38c70","dependencyHash":"dcda0b203f9ec5f15cd91deb26aba4eb696a7919d711208c24901dd43cf83894","tokensHash":"4209099d285a303a9de91afb937f97f58065806dee9e0cf8ec8c1ef2f26dbaa2"}`
 Depends on: `pnpm-lock.yaml`, `src/lib/i18n.tsx`
 
 ## ComboBox
@@ -283,7 +283,7 @@ Notes written in the code (not proof of review):
 
 Review scope: `full public API and shipped states`
 Review evidence: `{"source":{"kind":"starter","ref":"scripts/starter-catalog-baseline.json"}}`
-Versions: `{"codeHash":"7750d91fae3bb2072b8919b5c7f449eafcdfbbf0760d01487f04052c9040f083","cssHash":"84560471f12dce2da4fc80c1ab675cf9f59e26a9151a70038a84c97772dba238","dependencyHash":"dcda0b203f9ec5f15cd91deb26aba4eb696a7919d711208c24901dd43cf83894","tokensHash":"71e6c1affa77015288e4d66e76cf9bb5535b8255d55132f384cfafc7ef841c6b"}`
+Versions: `{"codeHash":"7750d91fae3bb2072b8919b5c7f449eafcdfbbf0760d01487f04052c9040f083","cssHash":"84560471f12dce2da4fc80c1ab675cf9f59e26a9151a70038a84c97772dba238","dependencyHash":"dcda0b203f9ec5f15cd91deb26aba4eb696a7919d711208c24901dd43cf83894","tokensHash":"4209099d285a303a9de91afb937f97f58065806dee9e0cf8ec8c1ef2f26dbaa2"}`
 Depends on: `pnpm-lock.yaml`, `src/lib/i18n.tsx`
 
 ## ContainedList
@@ -320,7 +320,7 @@ Notes written in the code (not proof of review):
 
 Review scope: `full public API and shipped states`
 Review evidence: `{"source":{"kind":"starter","ref":"scripts/starter-catalog-baseline.json"}}`
-Versions: `{"codeHash":"0bfbf246f54e8cd0c9f970715e9561d1224381d5110e5c4a61b129e91f8ebac1","cssHash":"d9fc49c4cbada1df460e528b32cb77400e5341529bd4bbafba0fa58602d2347b","dependencyHash":"46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de","tokensHash":"71e6c1affa77015288e4d66e76cf9bb5535b8255d55132f384cfafc7ef841c6b"}`
+Versions: `{"codeHash":"0bfbf246f54e8cd0c9f970715e9561d1224381d5110e5c4a61b129e91f8ebac1","cssHash":"d9fc49c4cbada1df460e528b32cb77400e5341529bd4bbafba0fa58602d2347b","dependencyHash":"46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de","tokensHash":"4209099d285a303a9de91afb937f97f58065806dee9e0cf8ec8c1ef2f26dbaa2"}`
 Depends on: `pnpm-lock.yaml`
 
 ## ContentSwitcher
@@ -357,7 +357,7 @@ Notes written in the code (not proof of review):
 
 Review scope: `full public API and shipped states`
 Review evidence: `{"source":{"kind":"starter","ref":"scripts/starter-catalog-baseline.json"}}`
-Versions: `{"codeHash":"41705509cd468a7fa0deb72d7fb7e96b207faefad3ed3b75af47203588a6be89","cssHash":"af2f361d71149a8cce3c381ae42e4571194ce4aa550682d094522398793a775c","dependencyHash":"dcda0b203f9ec5f15cd91deb26aba4eb696a7919d711208c24901dd43cf83894","tokensHash":"71e6c1affa77015288e4d66e76cf9bb5535b8255d55132f384cfafc7ef841c6b"}`
+Versions: `{"codeHash":"41705509cd468a7fa0deb72d7fb7e96b207faefad3ed3b75af47203588a6be89","cssHash":"af2f361d71149a8cce3c381ae42e4571194ce4aa550682d094522398793a775c","dependencyHash":"dcda0b203f9ec5f15cd91deb26aba4eb696a7919d711208c24901dd43cf83894","tokensHash":"4209099d285a303a9de91afb937f97f58065806dee9e0cf8ec8c1ef2f26dbaa2"}`
 Depends on: `pnpm-lock.yaml`, `src/lib/i18n.tsx`
 
 ## DatePicker
@@ -401,7 +401,7 @@ Notes written in the code (not proof of review):
 
 Review scope: `full public API and shipped states`
 Review evidence: `{"source":{"kind":"starter","ref":"scripts/starter-catalog-baseline.json"}}`
-Versions: `{"codeHash":"f8d44980c7c85f442acb9b15d217dddbdeb125ad385e95f94cbb3fbff9929dff","cssHash":"ec5614ed566fd36a95df8506a29ba747ad072df296b81e8a4e2ccccf193fb40f","dependencyHash":"dcda0b203f9ec5f15cd91deb26aba4eb696a7919d711208c24901dd43cf83894","tokensHash":"71e6c1affa77015288e4d66e76cf9bb5535b8255d55132f384cfafc7ef841c6b"}`
+Versions: `{"codeHash":"f8d44980c7c85f442acb9b15d217dddbdeb125ad385e95f94cbb3fbff9929dff","cssHash":"ec5614ed566fd36a95df8506a29ba747ad072df296b81e8a4e2ccccf193fb40f","dependencyHash":"dcda0b203f9ec5f15cd91deb26aba4eb696a7919d711208c24901dd43cf83894","tokensHash":"4209099d285a303a9de91afb937f97f58065806dee9e0cf8ec8c1ef2f26dbaa2"}`
 Depends on: `pnpm-lock.yaml`, `src/lib/i18n.tsx`
 
 ## Dropdown
@@ -447,7 +447,7 @@ Notes written in the code (not proof of review):
 
 Review scope: `full public API and shipped states`
 Review evidence: `{"source":{"kind":"starter","ref":"scripts/starter-catalog-baseline.json"}}`
-Versions: `{"codeHash":"a1fe73fe17ac429245a5e9c42cae86c24415f5d532e42ca9827ba39772dcbaad","cssHash":"02a67f3d2fa085685d21510a8cd90adb7403fc83d33d42cd1a8605b4fdaba629","dependencyHash":"dcda0b203f9ec5f15cd91deb26aba4eb696a7919d711208c24901dd43cf83894","tokensHash":"71e6c1affa77015288e4d66e76cf9bb5535b8255d55132f384cfafc7ef841c6b"}`
+Versions: `{"codeHash":"a1fe73fe17ac429245a5e9c42cae86c24415f5d532e42ca9827ba39772dcbaad","cssHash":"02a67f3d2fa085685d21510a8cd90adb7403fc83d33d42cd1a8605b4fdaba629","dependencyHash":"dcda0b203f9ec5f15cd91deb26aba4eb696a7919d711208c24901dd43cf83894","tokensHash":"4209099d285a303a9de91afb937f97f58065806dee9e0cf8ec8c1ef2f26dbaa2"}`
 Depends on: `pnpm-lock.yaml`, `src/lib/i18n.tsx`
 
 ## FileUploader
@@ -491,7 +491,7 @@ Notes written in the code (not proof of review):
 
 Review scope: `full public API and shipped states`
 Review evidence: `{"source":{"kind":"starter","ref":"scripts/starter-catalog-baseline.json"}}`
-Versions: `{"codeHash":"f34b8e3319a54cce41176d13b97d8f919632cc566eab57c1f8e6a4757b10ee25","cssHash":"7cac4b5c4bab50e768446ccd277a1416dd79e231f58ab155b24582d47efcab0b","dependencyHash":"dcda0b203f9ec5f15cd91deb26aba4eb696a7919d711208c24901dd43cf83894","tokensHash":"71e6c1affa77015288e4d66e76cf9bb5535b8255d55132f384cfafc7ef841c6b"}`
+Versions: `{"codeHash":"f34b8e3319a54cce41176d13b97d8f919632cc566eab57c1f8e6a4757b10ee25","cssHash":"7cac4b5c4bab50e768446ccd277a1416dd79e231f58ab155b24582d47efcab0b","dependencyHash":"dcda0b203f9ec5f15cd91deb26aba4eb696a7919d711208c24901dd43cf83894","tokensHash":"4209099d285a303a9de91afb937f97f58065806dee9e0cf8ec8c1ef2f26dbaa2"}`
 Depends on: `pnpm-lock.yaml`, `src/lib/i18n.tsx`
 
 ## Icon
@@ -522,7 +522,7 @@ Notes written in the code (not proof of review):
 
 Review scope: `full public API and shipped states`
 Review evidence: `{"source":{"kind":"starter","ref":"scripts/starter-catalog-baseline.json"}}`
-Versions: `{"codeHash":"b1dea3d1ba435fed9971acfdfcfabc13406de26beaf0b48f038178cceeb3a525","cssHash":"90618475f26ad96e8828c508cc9ea804b463da82c89814896a777d24834fe580","dependencyHash":"46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de","tokensHash":"71e6c1affa77015288e4d66e76cf9bb5535b8255d55132f384cfafc7ef841c6b"}`
+Versions: `{"codeHash":"b1dea3d1ba435fed9971acfdfcfabc13406de26beaf0b48f038178cceeb3a525","cssHash":"90618475f26ad96e8828c508cc9ea804b463da82c89814896a777d24834fe580","dependencyHash":"46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de","tokensHash":"4209099d285a303a9de91afb937f97f58065806dee9e0cf8ec8c1ef2f26dbaa2"}`
 Depends on: `pnpm-lock.yaml`
 
 ## IconButton
@@ -555,7 +555,7 @@ Notes written in the code (not proof of review):
 
 Review scope: `full public API and shipped states`
 Review evidence: `{"source":{"kind":"starter","ref":"scripts/starter-catalog-baseline.json"}}`
-Versions: `{"codeHash":"74a18609328cc083136d57b58a26fec89587b54e70de3fad5944bcb6487a9068","cssHash":"a27e8a6f1ab6702d959f2edc200e965706d18d29a474486e29f47995835e56c8","dependencyHash":"46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de","tokensHash":"71e6c1affa77015288e4d66e76cf9bb5535b8255d55132f384cfafc7ef841c6b"}`
+Versions: `{"codeHash":"74a18609328cc083136d57b58a26fec89587b54e70de3fad5944bcb6487a9068","cssHash":"a27e8a6f1ab6702d959f2edc200e965706d18d29a474486e29f47995835e56c8","dependencyHash":"46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de","tokensHash":"4209099d285a303a9de91afb937f97f58065806dee9e0cf8ec8c1ef2f26dbaa2"}`
 Depends on: `pnpm-lock.yaml`
 
 ## InlineLoading
@@ -585,7 +585,7 @@ Notes written in the code (not proof of review):
 
 Review scope: `full public API and shipped states`
 Review evidence: `{"source":{"kind":"starter","ref":"scripts/starter-catalog-baseline.json"}}`
-Versions: `{"codeHash":"d444571e4de760a7b01673eadf3f556ce57d45b464505bf0ab7806cb0a463281","cssHash":"56fbdf93cc9ec238b090aaf67e3794769b41e231e669ad4f3f914332b951f1f3","dependencyHash":"dcda0b203f9ec5f15cd91deb26aba4eb696a7919d711208c24901dd43cf83894","tokensHash":"71e6c1affa77015288e4d66e76cf9bb5535b8255d55132f384cfafc7ef841c6b"}`
+Versions: `{"codeHash":"d444571e4de760a7b01673eadf3f556ce57d45b464505bf0ab7806cb0a463281","cssHash":"56fbdf93cc9ec238b090aaf67e3794769b41e231e669ad4f3f914332b951f1f3","dependencyHash":"dcda0b203f9ec5f15cd91deb26aba4eb696a7919d711208c24901dd43cf83894","tokensHash":"4209099d285a303a9de91afb937f97f58065806dee9e0cf8ec8c1ef2f26dbaa2"}`
 Depends on: `pnpm-lock.yaml`, `src/lib/i18n.tsx`
 
 ## Link
@@ -618,7 +618,7 @@ Notes written in the code (not proof of review):
 
 Review scope: `[]`
 Review evidence: `null`
-Versions: `{"codeHash":"b771260c3995e0199f3b33b3b9ce0fed264456306857126d20ab5e553b23813f","cssHash":"938d0ac28ce39bc5f460f9bf16a91342a30fb65e79a4bf666e490bfa79a97d89","dependencyHash":"46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de","tokensHash":"71e6c1affa77015288e4d66e76cf9bb5535b8255d55132f384cfafc7ef841c6b"}`
+Versions: `{"codeHash":"b771260c3995e0199f3b33b3b9ce0fed264456306857126d20ab5e553b23813f","cssHash":"938d0ac28ce39bc5f460f9bf16a91342a30fb65e79a4bf666e490bfa79a97d89","dependencyHash":"46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de","tokensHash":"4209099d285a303a9de91afb937f97f58065806dee9e0cf8ec8c1ef2f26dbaa2"}`
 Depends on: `pnpm-lock.yaml`
 
 ## Loading
@@ -651,7 +651,7 @@ Notes written in the code (not proof of review):
 
 Review scope: `full public API and shipped states`
 Review evidence: `{"source":{"kind":"starter","ref":"scripts/starter-catalog-baseline.json"}}`
-Versions: `{"codeHash":"137028d82fd6a575a34e7f829617636d61273d440f3056136885425f24f1372c","cssHash":"983697dab7b8aa98ebf1ecd035acacf80c899c4b3a9c15e9a194d18221a2a6ed","dependencyHash":"dcda0b203f9ec5f15cd91deb26aba4eb696a7919d711208c24901dd43cf83894","tokensHash":"71e6c1affa77015288e4d66e76cf9bb5535b8255d55132f384cfafc7ef841c6b"}`
+Versions: `{"codeHash":"137028d82fd6a575a34e7f829617636d61273d440f3056136885425f24f1372c","cssHash":"983697dab7b8aa98ebf1ecd035acacf80c899c4b3a9c15e9a194d18221a2a6ed","dependencyHash":"dcda0b203f9ec5f15cd91deb26aba4eb696a7919d711208c24901dd43cf83894","tokensHash":"4209099d285a303a9de91afb937f97f58065806dee9e0cf8ec8c1ef2f26dbaa2"}`
 Depends on: `pnpm-lock.yaml`, `src/lib/i18n.tsx`
 
 ## Modal
@@ -696,7 +696,7 @@ Notes written in the code (not proof of review):
 
 Review scope: `full public API and shipped states`
 Review evidence: `{"source":{"kind":"starter","ref":"scripts/starter-catalog-baseline.json"}}`
-Versions: `{"codeHash":"ed4690ac9e1773c3a8855177a1deae76d152dfa26afe2aa90bd26d881496d72d","cssHash":"163f3645a1594ce790877aaa6ab7e58de946f499112b72148f06499f8799b15a","dependencyHash":"dcda0b203f9ec5f15cd91deb26aba4eb696a7919d711208c24901dd43cf83894","tokensHash":"71e6c1affa77015288e4d66e76cf9bb5535b8255d55132f384cfafc7ef841c6b"}`
+Versions: `{"codeHash":"ed4690ac9e1773c3a8855177a1deae76d152dfa26afe2aa90bd26d881496d72d","cssHash":"163f3645a1594ce790877aaa6ab7e58de946f499112b72148f06499f8799b15a","dependencyHash":"dcda0b203f9ec5f15cd91deb26aba4eb696a7919d711208c24901dd43cf83894","tokensHash":"4209099d285a303a9de91afb937f97f58065806dee9e0cf8ec8c1ef2f26dbaa2"}`
 Depends on: `pnpm-lock.yaml`, `src/lib/i18n.tsx`
 
 ## MultiSelect
@@ -740,7 +740,7 @@ Notes written in the code (not proof of review):
 
 Review scope: `full public API and shipped states`
 Review evidence: `{"source":{"kind":"starter","ref":"scripts/starter-catalog-baseline.json"}}`
-Versions: `{"codeHash":"ca58f60baa3fb52a2fb380f1afd6859712dfca3483e43c253ec876c7fdfc3434","cssHash":"21eb19ad6dbced5f9331e435c4440dbe87efc69518e18aa03f23baef85d4b879","dependencyHash":"dcda0b203f9ec5f15cd91deb26aba4eb696a7919d711208c24901dd43cf83894","tokensHash":"71e6c1affa77015288e4d66e76cf9bb5535b8255d55132f384cfafc7ef841c6b"}`
+Versions: `{"codeHash":"ca58f60baa3fb52a2fb380f1afd6859712dfca3483e43c253ec876c7fdfc3434","cssHash":"21eb19ad6dbced5f9331e435c4440dbe87efc69518e18aa03f23baef85d4b879","dependencyHash":"dcda0b203f9ec5f15cd91deb26aba4eb696a7919d711208c24901dd43cf83894","tokensHash":"4209099d285a303a9de91afb937f97f58065806dee9e0cf8ec8c1ef2f26dbaa2"}`
 Depends on: `pnpm-lock.yaml`, `src/lib/i18n.tsx`
 
 ## Navigation
@@ -749,8 +749,8 @@ Role: (no role written)
 Import: `import { Navigation } from "@/components/Navigation"`
 Source: `src/components/Navigation/index.ts`
 Status: approved_scope; API: supported; Page use: reviewed scope only; Auto checks: not_run
-Reason: Can be used only within the reviewed scope
-Behavior/structure/API: approved_scope; Visual: approved_scope
+Reason: Can be used only within the reviewed scope; Token values changed: check the visuals again
+Behavior/structure/API: approved_scope; Visual: needs_review (check again)
 
 ### Public props (! = required, ? = optional)
 - `variant?: NavigationVariant`; default: `"full"`; Layout style
@@ -776,7 +776,7 @@ export type NavigationVariant = "full" | "compact" | "detailed";
 
 Review scope: `[{"props":{"variant":"full","hasNotifications":true},"states":["default","hover","focus"]},{"props":{"variant":"compact","hasNotifications":false},"states":["default","hover","focus"]},{"props":{"variant":"detailed","hasNotifications":false},"states":["default","hover","focus"]}]`
 Review evidence: `{"reviewer":"Hassan","evidenceId":"Storybook: Full, Compact, Detailed; appearance:true, pointer:true, keyboard:true; ","reviewedAt":"2026-12-04T09:31:15.107Z","source":{"kind":"figma","ref":"https://www.figma.com/design/Gk7qj7N2Z6udi4cayuraA0/Hassan-Yin-Mei_Assignent2_Airbnb-UI-Kit?node-id=234-2096&m=dev"}}`
-Versions: `{"codeHash":"95921e6abd1e083bd590ed2e81116d98dd26b18869fb0f75eca0ccc68d0ea34a","cssHash":"69f7c5a51e22de9b0b44c58d85122820f6f280616035e2d764f9d71fee95d2a9","dependencyHash":"46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de","tokensHash":"71e6c1affa77015288e4d66e76cf9bb5535b8255d55132f384cfafc7ef841c6b"}`
+Versions: `{"codeHash":"95921e6abd1e083bd590ed2e81116d98dd26b18869fb0f75eca0ccc68d0ea34a","cssHash":"dc82dd624bbf3f9cd6d53a8ddda461790cd3362f2b2f703fa52d914f40740955","dependencyHash":"46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de","tokensHash":"4209099d285a303a9de91afb937f97f58065806dee9e0cf8ec8c1ef2f26dbaa2"}`
 Depends on: `pnpm-lock.yaml`
 
 ## Notification
@@ -812,7 +812,7 @@ Notes written in the code (not proof of review):
 
 Review scope: `full public API and shipped states`
 Review evidence: `{"source":{"kind":"starter","ref":"scripts/starter-catalog-baseline.json"}}`
-Versions: `{"codeHash":"607644b9d1d8046a98bd09bbd1c84fc499a8c8519470466b7c6758b6bab07c81","cssHash":"233165b0121b7565ac55180ff6f1b30207a97b75fd12d422f158ff9c34c480ff","dependencyHash":"dcda0b203f9ec5f15cd91deb26aba4eb696a7919d711208c24901dd43cf83894","tokensHash":"71e6c1affa77015288e4d66e76cf9bb5535b8255d55132f384cfafc7ef841c6b"}`
+Versions: `{"codeHash":"607644b9d1d8046a98bd09bbd1c84fc499a8c8519470466b7c6758b6bab07c81","cssHash":"233165b0121b7565ac55180ff6f1b30207a97b75fd12d422f158ff9c34c480ff","dependencyHash":"dcda0b203f9ec5f15cd91deb26aba4eb696a7919d711208c24901dd43cf83894","tokensHash":"4209099d285a303a9de91afb937f97f58065806dee9e0cf8ec8c1ef2f26dbaa2"}`
 Depends on: `pnpm-lock.yaml`, `src/lib/i18n.tsx`
 
 ## NumberInput
@@ -855,7 +855,7 @@ Notes written in the code (not proof of review):
 
 Review scope: `full public API and shipped states`
 Review evidence: `{"source":{"kind":"starter","ref":"scripts/starter-catalog-baseline.json"}}`
-Versions: `{"codeHash":"720b6c2f8e3963d21b4d1f94fe70702408be626baaeea87044698882d1d52514","cssHash":"fbcb4dbaea41732febcc45537c5e4183ce0f28eeb9da556d1e310837fa2cdc66","dependencyHash":"dcda0b203f9ec5f15cd91deb26aba4eb696a7919d711208c24901dd43cf83894","tokensHash":"71e6c1affa77015288e4d66e76cf9bb5535b8255d55132f384cfafc7ef841c6b"}`
+Versions: `{"codeHash":"720b6c2f8e3963d21b4d1f94fe70702408be626baaeea87044698882d1d52514","cssHash":"fbcb4dbaea41732febcc45537c5e4183ce0f28eeb9da556d1e310837fa2cdc66","dependencyHash":"dcda0b203f9ec5f15cd91deb26aba4eb696a7919d711208c24901dd43cf83894","tokensHash":"4209099d285a303a9de91afb937f97f58065806dee9e0cf8ec8c1ef2f26dbaa2"}`
 Depends on: `pnpm-lock.yaml`, `src/lib/i18n.tsx`
 
 ## OverflowMenu
@@ -893,7 +893,7 @@ Notes written in the code (not proof of review):
 
 Review scope: `full public API and shipped states`
 Review evidence: `{"source":{"kind":"starter","ref":"scripts/starter-catalog-baseline.json"}}`
-Versions: `{"codeHash":"b759d04f52c5e9264e2fde55eb88ea857dedb0b8c09723849551baa55dd74c6f","cssHash":"3dc00f43723cc226c69d0cc73e4f4bfd46bef4c997932197f0bca96e3d4763a7","dependencyHash":"dcda0b203f9ec5f15cd91deb26aba4eb696a7919d711208c24901dd43cf83894","tokensHash":"71e6c1affa77015288e4d66e76cf9bb5535b8255d55132f384cfafc7ef841c6b"}`
+Versions: `{"codeHash":"b759d04f52c5e9264e2fde55eb88ea857dedb0b8c09723849551baa55dd74c6f","cssHash":"3dc00f43723cc226c69d0cc73e4f4bfd46bef4c997932197f0bca96e3d4763a7","dependencyHash":"dcda0b203f9ec5f15cd91deb26aba4eb696a7919d711208c24901dd43cf83894","tokensHash":"4209099d285a303a9de91afb937f97f58065806dee9e0cf8ec8c1ef2f26dbaa2"}`
 Depends on: `pnpm-lock.yaml`, `src/lib/i18n.tsx`
 
 ## Pagination
@@ -931,7 +931,7 @@ Notes written in the code (not proof of review):
 
 Review scope: `full public API and shipped states`
 Review evidence: `{"source":{"kind":"starter","ref":"scripts/starter-catalog-baseline.json"}}`
-Versions: `{"codeHash":"1b6e093a25077dee04b114fb9906609b32fcb32cd4fe4aeff79cb91c38f95892","cssHash":"82c55c9353ce2d24c1d97bf63b7dca51c3a871f464a09bbf701ef971de2bfea7","dependencyHash":"dcda0b203f9ec5f15cd91deb26aba4eb696a7919d711208c24901dd43cf83894","tokensHash":"71e6c1affa77015288e4d66e76cf9bb5535b8255d55132f384cfafc7ef841c6b"}`
+Versions: `{"codeHash":"1b6e093a25077dee04b114fb9906609b32fcb32cd4fe4aeff79cb91c38f95892","cssHash":"82c55c9353ce2d24c1d97bf63b7dca51c3a871f464a09bbf701ef971de2bfea7","dependencyHash":"dcda0b203f9ec5f15cd91deb26aba4eb696a7919d711208c24901dd43cf83894","tokensHash":"4209099d285a303a9de91afb937f97f58065806dee9e0cf8ec8c1ef2f26dbaa2"}`
 Depends on: `pnpm-lock.yaml`, `src/lib/i18n.tsx`
 
 ## Popover
@@ -968,7 +968,7 @@ Notes written in the code (not proof of review):
 
 Review scope: `full public API and shipped states`
 Review evidence: `{"source":{"kind":"starter","ref":"scripts/starter-catalog-baseline.json"}}`
-Versions: `{"codeHash":"24a5dd8ca7a291e2c36f909d7e5266887237fed8a575ef15bd4989be9e856c76","cssHash":"09eaf97bf3d7669864f61df00e7e5c2ee9c091b08ec47e60adf3fc635ae22646","dependencyHash":"dcda0b203f9ec5f15cd91deb26aba4eb696a7919d711208c24901dd43cf83894","tokensHash":"71e6c1affa77015288e4d66e76cf9bb5535b8255d55132f384cfafc7ef841c6b"}`
+Versions: `{"codeHash":"24a5dd8ca7a291e2c36f909d7e5266887237fed8a575ef15bd4989be9e856c76","cssHash":"09eaf97bf3d7669864f61df00e7e5c2ee9c091b08ec47e60adf3fc635ae22646","dependencyHash":"dcda0b203f9ec5f15cd91deb26aba4eb696a7919d711208c24901dd43cf83894","tokensHash":"4209099d285a303a9de91afb937f97f58065806dee9e0cf8ec8c1ef2f26dbaa2"}`
 Depends on: `pnpm-lock.yaml`, `src/lib/i18n.tsx`
 
 ## ProgressBar
@@ -1008,7 +1008,7 @@ Notes written in the code (not proof of review):
 
 Review scope: `full public API and shipped states`
 Review evidence: `{"source":{"kind":"starter","ref":"scripts/starter-catalog-baseline.json"}}`
-Versions: `{"codeHash":"80b08f987bc4847f7771a2c098f906b8a4521a3b5c2d47c59dd83c93eaf710fa","cssHash":"7070bf09e46496d1b963470405fb45d9ca4cacf2586c4b55e537f9cda07d0a1a","dependencyHash":"dcda0b203f9ec5f15cd91deb26aba4eb696a7919d711208c24901dd43cf83894","tokensHash":"71e6c1affa77015288e4d66e76cf9bb5535b8255d55132f384cfafc7ef841c6b"}`
+Versions: `{"codeHash":"80b08f987bc4847f7771a2c098f906b8a4521a3b5c2d47c59dd83c93eaf710fa","cssHash":"7070bf09e46496d1b963470405fb45d9ca4cacf2586c4b55e537f9cda07d0a1a","dependencyHash":"dcda0b203f9ec5f15cd91deb26aba4eb696a7919d711208c24901dd43cf83894","tokensHash":"4209099d285a303a9de91afb937f97f58065806dee9e0cf8ec8c1ef2f26dbaa2"}`
 Depends on: `pnpm-lock.yaml`, `src/lib/i18n.tsx`
 
 ## ProgressIndicator
@@ -1047,7 +1047,7 @@ Notes written in the code (not proof of review):
 
 Review scope: `full public API and shipped states`
 Review evidence: `{"source":{"kind":"starter","ref":"scripts/starter-catalog-baseline.json"}}`
-Versions: `{"codeHash":"7c3f04bb0401515f0aafdd152ec75e698b67d7734a4fc68a3ba4c281fec7d15d","cssHash":"5d29ea5bb0ee9de5fff22fe41af2ebfc1cb1c89e20fe2c6030fa11afbf7dc9e2","dependencyHash":"dcda0b203f9ec5f15cd91deb26aba4eb696a7919d711208c24901dd43cf83894","tokensHash":"71e6c1affa77015288e4d66e76cf9bb5535b8255d55132f384cfafc7ef841c6b"}`
+Versions: `{"codeHash":"7c3f04bb0401515f0aafdd152ec75e698b67d7734a4fc68a3ba4c281fec7d15d","cssHash":"5d29ea5bb0ee9de5fff22fe41af2ebfc1cb1c89e20fe2c6030fa11afbf7dc9e2","dependencyHash":"dcda0b203f9ec5f15cd91deb26aba4eb696a7919d711208c24901dd43cf83894","tokensHash":"4209099d285a303a9de91afb937f97f58065806dee9e0cf8ec8c1ef2f26dbaa2"}`
 Depends on: `pnpm-lock.yaml`, `src/lib/i18n.tsx`
 
 ## RadioButton
@@ -1085,7 +1085,7 @@ Notes written in the code (not proof of review):
 
 Review scope: `full public API and shipped states`
 Review evidence: `{"source":{"kind":"starter","ref":"scripts/starter-catalog-baseline.json"}}`
-Versions: `{"codeHash":"ee5ee3f7c7df2dc195275c28ed8dd3362d881e0b747ef648a32e658f8560b53b","cssHash":"c90a941dc80141a4087e87014e83aff99869ce726e870b0f5cd5592cbdff3fec","dependencyHash":"46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de","tokensHash":"71e6c1affa77015288e4d66e76cf9bb5535b8255d55132f384cfafc7ef841c6b"}`
+Versions: `{"codeHash":"ee5ee3f7c7df2dc195275c28ed8dd3362d881e0b747ef648a32e658f8560b53b","cssHash":"c90a941dc80141a4087e87014e83aff99869ce726e870b0f5cd5592cbdff3fec","dependencyHash":"46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de","tokensHash":"4209099d285a303a9de91afb937f97f58065806dee9e0cf8ec8c1ef2f26dbaa2"}`
 Depends on: `pnpm-lock.yaml`
 
 ## Search
@@ -1119,7 +1119,7 @@ Notes written in the code (not proof of review):
 
 Review scope: `full public API and shipped states`
 Review evidence: `{"source":{"kind":"starter","ref":"scripts/starter-catalog-baseline.json"}}`
-Versions: `{"codeHash":"3585ebc4d94cf7b76f9482c4572b3b841e078b7f97db9d48947d18b17240eb39","cssHash":"5310513f302f1713ef92aef04c8ca68982d09bd07d96bf9a38725cf8ec05da77","dependencyHash":"0778067baa81a2b6b636b15bcb6f7db028bd535a783ef1ededc6fbf5c9485e3a","tokensHash":"71e6c1affa77015288e4d66e76cf9bb5535b8255d55132f384cfafc7ef841c6b"}`
+Versions: `{"codeHash":"3585ebc4d94cf7b76f9482c4572b3b841e078b7f97db9d48947d18b17240eb39","cssHash":"5310513f302f1713ef92aef04c8ca68982d09bd07d96bf9a38725cf8ec05da77","dependencyHash":"0778067baa81a2b6b636b15bcb6f7db028bd535a783ef1ededc6fbf5c9485e3a","tokensHash":"4209099d285a303a9de91afb937f97f58065806dee9e0cf8ec8c1ef2f26dbaa2"}`
 Depends on: `pnpm-lock.yaml`, `src/lib/i18n.tsx`, `src/lib/refs.ts`
 
 ## Select
@@ -1154,7 +1154,7 @@ Notes written in the code (not proof of review):
 
 Review scope: `full public API and shipped states`
 Review evidence: `{"source":{"kind":"starter","ref":"scripts/starter-catalog-baseline.json"}}`
-Versions: `{"codeHash":"3008687e41858a183159a28175415767cf8b48e09041d302d39641785134965c","cssHash":"f2fef4fdb86774cd1490e70a3c992329e0d93752ba4f079dc39cca7af268c9cd","dependencyHash":"46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de","tokensHash":"71e6c1affa77015288e4d66e76cf9bb5535b8255d55132f384cfafc7ef841c6b"}`
+Versions: `{"codeHash":"3008687e41858a183159a28175415767cf8b48e09041d302d39641785134965c","cssHash":"f2fef4fdb86774cd1490e70a3c992329e0d93752ba4f079dc39cca7af268c9cd","dependencyHash":"46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de","tokensHash":"4209099d285a303a9de91afb937f97f58065806dee9e0cf8ec8c1ef2f26dbaa2"}`
 Depends on: `pnpm-lock.yaml`
 
 ## Skeleton
@@ -1187,7 +1187,7 @@ Notes written in the code (not proof of review):
 
 Review scope: `full public API and shipped states`
 Review evidence: `{"source":{"kind":"starter","ref":"scripts/starter-catalog-baseline.json"}}`
-Versions: `{"codeHash":"c53f17b413736b6d58840a25c427c2324a2347cfae49c58f363958a359f1efaf","cssHash":"3540007f15a9577ea45ee51e4fbb1cf4f6a90584b8d7be349f3bedf4182ef15e","dependencyHash":"46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de","tokensHash":"71e6c1affa77015288e4d66e76cf9bb5535b8255d55132f384cfafc7ef841c6b"}`
+Versions: `{"codeHash":"c53f17b413736b6d58840a25c427c2324a2347cfae49c58f363958a359f1efaf","cssHash":"3540007f15a9577ea45ee51e4fbb1cf4f6a90584b8d7be349f3bedf4182ef15e","dependencyHash":"46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de","tokensHash":"4209099d285a303a9de91afb937f97f58065806dee9e0cf8ec8c1ef2f26dbaa2"}`
 Depends on: `pnpm-lock.yaml`
 
 ## Slider
@@ -1227,7 +1227,7 @@ Notes written in the code (not proof of review):
 
 Review scope: `full public API and shipped states`
 Review evidence: `{"source":{"kind":"starter","ref":"scripts/starter-catalog-baseline.json"}}`
-Versions: `{"codeHash":"212a2d65986501efa780e2d1b8b11034b35712f0d6d7ac29089daf2807f0404c","cssHash":"da542604799594aef7db6d4296c03f03980c89f0275dc9742dd9fb764b9e18fb","dependencyHash":"46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de","tokensHash":"71e6c1affa77015288e4d66e76cf9bb5535b8255d55132f384cfafc7ef841c6b"}`
+Versions: `{"codeHash":"212a2d65986501efa780e2d1b8b11034b35712f0d6d7ac29089daf2807f0404c","cssHash":"da542604799594aef7db6d4296c03f03980c89f0275dc9742dd9fb764b9e18fb","dependencyHash":"46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de","tokensHash":"4209099d285a303a9de91afb937f97f58065806dee9e0cf8ec8c1ef2f26dbaa2"}`
 Depends on: `pnpm-lock.yaml`
 
 ## StructuredList
@@ -1266,7 +1266,7 @@ Notes written in the code (not proof of review):
 
 Review scope: `full public API and shipped states`
 Review evidence: `{"source":{"kind":"starter","ref":"scripts/starter-catalog-baseline.json"}}`
-Versions: `{"codeHash":"11f2c03b1ebfec9adbc383fd2634e909762deff099dddeb8da5ca05d9ff2aae5","cssHash":"3e37e77b59716514f16b4a9cfbc9c29765f7b29c31edb1e52e21c4ffac29ce4b","dependencyHash":"dcda0b203f9ec5f15cd91deb26aba4eb696a7919d711208c24901dd43cf83894","tokensHash":"71e6c1affa77015288e4d66e76cf9bb5535b8255d55132f384cfafc7ef841c6b"}`
+Versions: `{"codeHash":"11f2c03b1ebfec9adbc383fd2634e909762deff099dddeb8da5ca05d9ff2aae5","cssHash":"3e37e77b59716514f16b4a9cfbc9c29765f7b29c31edb1e52e21c4ffac29ce4b","dependencyHash":"dcda0b203f9ec5f15cd91deb26aba4eb696a7919d711208c24901dd43cf83894","tokensHash":"4209099d285a303a9de91afb937f97f58065806dee9e0cf8ec8c1ef2f26dbaa2"}`
 Depends on: `pnpm-lock.yaml`, `src/lib/i18n.tsx`
 
 ## Tabs
@@ -1274,9 +1274,9 @@ Depends on: `pnpm-lock.yaml`, `src/lib/i18n.tsx`
 Role: A row of tabs that switches between panels of content.
 Import: `import { Tabs } from "@/components/Tabs"`
 Source: `src/components/Tabs/index.ts`
-Status: starter; API: supported; Page use: full public API; Auto checks: not_run
-Reason: Starter part, unchanged
-Behavior/structure/API: starter; Visual: starter
+Status: approved_scope; API: supported; Page use: reviewed scope only; Auto checks: not_run
+Reason: Can be used only within the reviewed scope; Token values changed: check the visuals again
+Behavior/structure/API: approved_scope; Visual: needs_review (check again)
 
 ### Public props (! = required, ? = optional)
 - `variant?: TabsVariant`; default: `"line"`; Figma: Variant
@@ -1292,10 +1292,10 @@ Native attributes: `HTMLAttributes<HTMLDivElement>`. Not every event or ARIA att
 
 Types:
 ````ts
-export interface TabItem { id: string; label: string; content: ReactNode; disabled?: boolean; }
+export interface TabItem { id: string; label: string; content: ReactNode; disabled?: boolean; iconSrc?: string; iconAlt?: string; }
 export type TabsOrientation = "horizontal" | "vertical";
 export type TabsSize = "sm" | "md";
-export type TabsVariant = "line" | "contained";
+export type TabsVariant = "line" | "contained" | "tile";
 ````
 
 Notes written in the code (not proof of review):
@@ -1305,10 +1305,10 @@ Notes written in the code (not proof of review):
 > into the whole tab list, and inside it the arrow keys move between tabs. With 10 tabs, nobody has to press Tab 10 times.
 > The arrow direction follows orientation (←→ when horizontal, ↑↓ when vertical).
 
-Review scope: `full public API and shipped states`
-Review evidence: `{"source":{"kind":"starter","ref":"scripts/starter-catalog-baseline.json"}}`
-Versions: `{"codeHash":"17af55844dab84a292b5a4b3ea3587668bca8655d20a3e1cb3856d96a4963ba4","cssHash":"0a09328c73b881c3275b61a03e9b0608101c65241adda164c5ffa3901f110398","dependencyHash":"dcda0b203f9ec5f15cd91deb26aba4eb696a7919d711208c24901dd43cf83894","tokensHash":"71e6c1affa77015288e4d66e76cf9bb5535b8255d55132f384cfafc7ef841c6b"}`
-Depends on: `pnpm-lock.yaml`, `src/lib/i18n.tsx`
+Review scope: `[{"props":{"variant":"line"},"states":["default"]},{"props":{"variant":"contained"},"states":["default"]},{"props":{"variant":"tile"},"states":["default"]}]`
+Review evidence: `{"reviewer":"Student","evidenceId":"Added tile variant for service tabs","reviewedAt":"2026-12-05T22:07:27.420Z","source":{"kind":"spec","ref":"docs/plans/components/Tabs-tile.md"}}`
+Versions: `{"codeHash":"989ae63895f66efb571accd9d890f4e12a0af618b7591062e3a558396caf7288","cssHash":"53cc5288758bd2ac01085a7a3647a16e9df1ff9bb27cfcd29d2184f4d5ad22f7","dependencyHash":"06e9100df48e831008060514654e67906ca46046d38151c937c9c43b9fe5188a","tokensHash":"4209099d285a303a9de91afb937f97f58065806dee9e0cf8ec8c1ef2f26dbaa2"}`
+Depends on: `pnpm-lock.yaml`, `src/assets/images.ts`, `src/lib/i18n.tsx`
 
 ## Tag
 
@@ -1342,7 +1342,7 @@ Notes written in the code (not proof of review):
 
 Review scope: `full public API and shipped states`
 Review evidence: `{"source":{"kind":"starter","ref":"scripts/starter-catalog-baseline.json"}}`
-Versions: `{"codeHash":"6942312f4c3e594dccfb359cd3a1a35588dcb9cd3817995dc4db473ba9b3a74b","cssHash":"a409b276e70a6b728991eadcc194764fd530b1abfbb1002bad4971885d816292","dependencyHash":"dcda0b203f9ec5f15cd91deb26aba4eb696a7919d711208c24901dd43cf83894","tokensHash":"71e6c1affa77015288e4d66e76cf9bb5535b8255d55132f384cfafc7ef841c6b"}`
+Versions: `{"codeHash":"6942312f4c3e594dccfb359cd3a1a35588dcb9cd3817995dc4db473ba9b3a74b","cssHash":"a409b276e70a6b728991eadcc194764fd530b1abfbb1002bad4971885d816292","dependencyHash":"dcda0b203f9ec5f15cd91deb26aba4eb696a7919d711208c24901dd43cf83894","tokensHash":"4209099d285a303a9de91afb937f97f58065806dee9e0cf8ec8c1ef2f26dbaa2"}`
 Depends on: `pnpm-lock.yaml`, `src/lib/i18n.tsx`
 
 ## Text
@@ -1350,9 +1350,9 @@ Depends on: `pnpm-lock.yaml`, `src/lib/i18n.tsx`
 Role: Single source for static text and native headings. Starter spec Text revision 2.
 Import: `import { Text } from "@/components/Text"`
 Source: `src/components/Text/index.ts`
-Status: starter; API: supported; Page use: full public API; Auto checks: not_run
-Reason: Starter part, unchanged
-Behavior/structure/API: starter; Visual: starter
+Status: approved_scope; API: supported; Page use: reviewed scope only; Auto checks: not_run
+Reason: Can be used only within the reviewed scope; Token values changed: check the visuals again
+Behavior/structure/API: approved_scope; Visual: needs_review (check again)
 
 ### Public props (! = required, ? = optional)
 - `children!: ReactNode`; default: `unknown`; The text to show. Give headings meaningful text.
@@ -1366,16 +1366,16 @@ Behavior/structure/API: starter; Visual: starter
 Types:
 ````ts
 export type TextAs = "span" | "p" | "h1" | "h2" | "h3" | "h4" | "h5" | "h6";
-export type TextTone = "default" | "secondary";
+export type TextTone = "default" | "secondary" | "inverted";
 export type TextVariant = "body" | "body-sm" | "title";
 ````
 
 Notes written in the code (not proof of review):
 > Single source for static text and native headings. Starter spec Text revision 2.
 
-Review scope: `full public API and shipped states`
-Review evidence: `{"source":{"kind":"starter","ref":"scripts/starter-catalog-baseline.json"}}`
-Versions: `{"codeHash":"6a4988876058e71f062874b336212e9d0be9833fcec2949a77409f5818013fd7","cssHash":"3324044cee78fc329d9cb2df9e9a6eeb153eef8c25f168a79ff797f875a43b5d","dependencyHash":"46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de","tokensHash":"71e6c1affa77015288e4d66e76cf9bb5535b8255d55132f384cfafc7ef841c6b"}`
+Review scope: `[{"props":{"as":"h1","variant":"title","tone":"default"},"states":["default"]},{"props":{"as":"h1","variant":"title","tone":"inverted"},"states":["default"]},{"props":{"as":"h2","variant":"title","tone":"default"},"states":["default"]},{"props":{"as":"span","variant":"body","tone":"default"},"states":["default"]},{"props":{"as":"span","variant":"body-sm","tone":"default"},"states":["default"]},{"props":{"as":"span","variant":"body-sm","tone":"secondary"},"states":["default"]},{"props":{"as":"span","variant":"title","tone":"default"},"states":["default"]}]`
+Review evidence: `{"reviewer":"Student","evidenceId":"Hero overlay with inverted title","reviewedAt":"2026-12-05T14:12:01.984Z","source":{"kind":"spec","ref":"docs/plans/pages/AirbnbClone.md"}}`
+Versions: `{"codeHash":"2a88506cde27f72b11058e5c594ec5b05dc1068136ab2dd2059bc40fb6b15e6b","cssHash":"ed92a717c15c7952dc0fb8aa226ca671455e0d433d621363d6dbb88095a435ee","dependencyHash":"46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de","tokensHash":"4209099d285a303a9de91afb937f97f58065806dee9e0cf8ec8c1ef2f26dbaa2"}`
 Depends on: `pnpm-lock.yaml`
 
 ## TextInput
@@ -1409,7 +1409,7 @@ Notes written in the code (not proof of review):
 
 Review scope: `full public API and shipped states`
 Review evidence: `{"source":{"kind":"starter","ref":"scripts/starter-catalog-baseline.json"}}`
-Versions: `{"codeHash":"ea7aa66f550dfb462c51c3a8bba93d44925e424fd360d5579c01af4550d4561d","cssHash":"390cc18d732cd02b6ca7808d86443abf2c24fc98af785fbd95a03823aeab00b2","dependencyHash":"46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de","tokensHash":"71e6c1affa77015288e4d66e76cf9bb5535b8255d55132f384cfafc7ef841c6b"}`
+Versions: `{"codeHash":"ea7aa66f550dfb462c51c3a8bba93d44925e424fd360d5579c01af4550d4561d","cssHash":"390cc18d732cd02b6ca7808d86443abf2c24fc98af785fbd95a03823aeab00b2","dependencyHash":"46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de","tokensHash":"4209099d285a303a9de91afb937f97f58065806dee9e0cf8ec8c1ef2f26dbaa2"}`
 Depends on: `pnpm-lock.yaml`
 
 ## Textarea
@@ -1441,7 +1441,7 @@ Notes written in the code (not proof of review):
 
 Review scope: `full public API and shipped states`
 Review evidence: `{"source":{"kind":"starter","ref":"scripts/starter-catalog-baseline.json"}}`
-Versions: `{"codeHash":"91301d80b2d0852fa2c45fd0ef289786dcc5ac3222bffceba4a8f54098b02941","cssHash":"819344f50c97e1eaba57920cb604c8fa45293b57e079bb14127f95d2d2df62f9","dependencyHash":"46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de","tokensHash":"71e6c1affa77015288e4d66e76cf9bb5535b8255d55132f384cfafc7ef841c6b"}`
+Versions: `{"codeHash":"91301d80b2d0852fa2c45fd0ef289786dcc5ac3222bffceba4a8f54098b02941","cssHash":"819344f50c97e1eaba57920cb604c8fa45293b57e079bb14127f95d2d2df62f9","dependencyHash":"46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de","tokensHash":"4209099d285a303a9de91afb937f97f58065806dee9e0cf8ec8c1ef2f26dbaa2"}`
 Depends on: `pnpm-lock.yaml`
 
 ## Tile
@@ -1481,7 +1481,7 @@ Notes written in the code (not proof of review):
 
 Review scope: `full public API and shipped states`
 Review evidence: `{"source":{"kind":"starter","ref":"scripts/starter-catalog-baseline.json"}}`
-Versions: `{"codeHash":"e24b336b4990f4656b9fedfa1383c65fbcc844a9fb4b6c9576c814876150ec51","cssHash":"8f1cc36dcd38fcae79b9245961b46325495f46df43e1f0fd7792fb79f8e33140","dependencyHash":"46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de","tokensHash":"71e6c1affa77015288e4d66e76cf9bb5535b8255d55132f384cfafc7ef841c6b"}`
+Versions: `{"codeHash":"e24b336b4990f4656b9fedfa1383c65fbcc844a9fb4b6c9576c814876150ec51","cssHash":"8f1cc36dcd38fcae79b9245961b46325495f46df43e1f0fd7792fb79f8e33140","dependencyHash":"46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de","tokensHash":"4209099d285a303a9de91afb937f97f58065806dee9e0cf8ec8c1ef2f26dbaa2"}`
 Depends on: `pnpm-lock.yaml`
 
 ## TimePicker
@@ -1524,7 +1524,7 @@ Notes written in the code (not proof of review):
 
 Review scope: `full public API and shipped states`
 Review evidence: `{"source":{"kind":"starter","ref":"scripts/starter-catalog-baseline.json"}}`
-Versions: `{"codeHash":"80e06abe08360521c78a331673155e933fac888ed6a3cb07d80fddf3ef31b08c","cssHash":"a1ce6889c7d97ffd68855973fe43ee8b95b5ce1a0a921f69db693867d4fd413a","dependencyHash":"dcda0b203f9ec5f15cd91deb26aba4eb696a7919d711208c24901dd43cf83894","tokensHash":"71e6c1affa77015288e4d66e76cf9bb5535b8255d55132f384cfafc7ef841c6b"}`
+Versions: `{"codeHash":"80e06abe08360521c78a331673155e933fac888ed6a3cb07d80fddf3ef31b08c","cssHash":"a1ce6889c7d97ffd68855973fe43ee8b95b5ce1a0a921f69db693867d4fd413a","dependencyHash":"dcda0b203f9ec5f15cd91deb26aba4eb696a7919d711208c24901dd43cf83894","tokensHash":"4209099d285a303a9de91afb937f97f58065806dee9e0cf8ec8c1ef2f26dbaa2"}`
 Depends on: `pnpm-lock.yaml`, `src/lib/i18n.tsx`
 
 ## Toggle
@@ -1560,7 +1560,7 @@ Notes written in the code (not proof of review):
 
 Review scope: `full public API and shipped states`
 Review evidence: `{"source":{"kind":"starter","ref":"scripts/starter-catalog-baseline.json"}}`
-Versions: `{"codeHash":"136dfd34cfc64f81ba0731332fe90ab2060279496980c1ed79be76ff65a5c197","cssHash":"2381be07c87ac877ea3f4b997e61e94cb7c1f074f29d228a544b2a40174c7698","dependencyHash":"46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de","tokensHash":"71e6c1affa77015288e4d66e76cf9bb5535b8255d55132f384cfafc7ef841c6b"}`
+Versions: `{"codeHash":"136dfd34cfc64f81ba0731332fe90ab2060279496980c1ed79be76ff65a5c197","cssHash":"2381be07c87ac877ea3f4b997e61e94cb7c1f074f29d228a544b2a40174c7698","dependencyHash":"46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de","tokensHash":"4209099d285a303a9de91afb937f97f58065806dee9e0cf8ec8c1ef2f26dbaa2"}`
 Depends on: `pnpm-lock.yaml`
 
 ## Toggletip
@@ -1593,7 +1593,7 @@ Notes written in the code (not proof of review):
 
 Review scope: `full public API and shipped states`
 Review evidence: `{"source":{"kind":"starter","ref":"scripts/starter-catalog-baseline.json"}}`
-Versions: `{"codeHash":"fe9198a413e8265aa558f2639b3e02af894397e739a6aa5cad2dccf423ee6cd7","cssHash":"d0679a0b489a6b1d9032f3a0d8628ca74621174a798b2aa5bd601ac8a64e3fd7","dependencyHash":"dcda0b203f9ec5f15cd91deb26aba4eb696a7919d711208c24901dd43cf83894","tokensHash":"71e6c1affa77015288e4d66e76cf9bb5535b8255d55132f384cfafc7ef841c6b"}`
+Versions: `{"codeHash":"fe9198a413e8265aa558f2639b3e02af894397e739a6aa5cad2dccf423ee6cd7","cssHash":"d0679a0b489a6b1d9032f3a0d8628ca74621174a798b2aa5bd601ac8a64e3fd7","dependencyHash":"dcda0b203f9ec5f15cd91deb26aba4eb696a7919d711208c24901dd43cf83894","tokensHash":"4209099d285a303a9de91afb937f97f58065806dee9e0cf8ec8c1ef2f26dbaa2"}`
 Depends on: `pnpm-lock.yaml`, `src/lib/i18n.tsx`
 
 ## Tooltip
@@ -1625,7 +1625,7 @@ Notes written in the code (not proof of review):
 
 Review scope: `full public API and shipped states`
 Review evidence: `{"source":{"kind":"starter","ref":"scripts/starter-catalog-baseline.json"}}`
-Versions: `{"codeHash":"6715a4132c0538bf4e9516394f52cef17c8e1515c898dba59312741c192ef66d","cssHash":"2f7fa4e6b9fd261c3edbd45b96b38a7b6c1955c31b55964f2bf5bd5eee45d001","dependencyHash":"46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de","tokensHash":"71e6c1affa77015288e4d66e76cf9bb5535b8255d55132f384cfafc7ef841c6b"}`
+Versions: `{"codeHash":"6715a4132c0538bf4e9516394f52cef17c8e1515c898dba59312741c192ef66d","cssHash":"2f7fa4e6b9fd261c3edbd45b96b38a7b6c1955c31b55964f2bf5bd5eee45d001","dependencyHash":"46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de","tokensHash":"4209099d285a303a9de91afb937f97f58065806dee9e0cf8ec8c1ef2f26dbaa2"}`
 Depends on: `pnpm-lock.yaml`
 
 ## TreeView
@@ -1667,5 +1667,5 @@ Notes written in the code (not proof of review):
 
 Review scope: `full public API and shipped states`
 Review evidence: `{"source":{"kind":"starter","ref":"scripts/starter-catalog-baseline.json"}}`
-Versions: `{"codeHash":"b7e4d4d42f11888ad7fdd69c8b6039988948c661ae19e67a39862b823711ed3d","cssHash":"dd1edf1ddf942ae54026d0b510206370ea4c88a1e5f3ab267cc037010920f5d5","dependencyHash":"dcda0b203f9ec5f15cd91deb26aba4eb696a7919d711208c24901dd43cf83894","tokensHash":"71e6c1affa77015288e4d66e76cf9bb5535b8255d55132f384cfafc7ef841c6b"}`
+Versions: `{"codeHash":"b7e4d4d42f11888ad7fdd69c8b6039988948c661ae19e67a39862b823711ed3d","cssHash":"dd1edf1ddf942ae54026d0b510206370ea4c88a1e5f3ab267cc037010920f5d5","dependencyHash":"dcda0b203f9ec5f15cd91deb26aba4eb696a7919d711208c24901dd43cf83894","tokensHash":"4209099d285a303a9de91afb937f97f58065806dee9e0cf8ec8c1ef2f26dbaa2"}`
 Depends on: `pnpm-lock.yaml`, `src/lib/i18n.tsx`
